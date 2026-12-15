@@ -151,6 +151,8 @@ a.card:hover{transform:translateY(-2px);border-color:var(--blue)}
 .opt.right{border-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--card))}
 .opt.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 9%,var(--card))}
 .opt .mark{margin-inline-start:auto;font-weight:900}
+.opt[disabled]{opacity:1;cursor:default}
+.q-after{margin-top:6px}
 .why{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--chip);font-size:.92rem;color:var(--ink-2)}
 .why b{color:var(--ink)}
 .score-big{font-size:3rem;font-weight:900;line-height:1}

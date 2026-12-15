@@ -211,7 +211,9 @@
         '<div class="btn-row mt"><button class="btn btn-primary" id="chk">تحقق</button><button class="btn btn-ghost" id="skip">تخطّي</button></div>' +
         '<div id="fb" class="mt"></div></div>';
       const inp = box.querySelector('#ans');
-      inp.focus();
+      const restore = U.keepPlace(box, false);
+      try { inp.focus({ preventScroll: true }); } catch (e) { inp.focus(); }
+      restore(false);
       const check = () => {
         const val = inp.value.trim().toLowerCase();
         const ok = val === w.en.toLowerCase();

@@ -42,56 +42,103 @@
     return '<div class="bar"><span style="width:' + Math.max(0, Math.min(100, p)) + '%"></span></div>';
   }
 
+  /* keep the quiz where it is on screen: remember the top of the quiz before the DOM changes,
+     then put it back at the same place (or bring it into view) afterwards. */
+  function keepPlace(host, scrollToHost) {
+    const y = window.scrollY || window.pageYOffset || 0;
+    const top = host.getBoundingClientRect().top + y;
+    return function restore(bringIntoView) {
+      if (bringIntoView) {
+        const target = Math.max(0, top - 72); // 72px clears the sticky header
+        window.scrollTo({ top: target, behavior: 'auto' });
+      } else {
+        window.scrollTo({ top: y, behavior: 'auto' });
+      }
+    };
+  }
+
   /* ---------------- quiz engine ----------------
      questions: [{ q, opts:[...], a:index, why, audio? }]
-     opts: { pass, onFinish(correct,total), title } */
+     opts: { pass, onFinish(correct,total,pct), backHref }
+     Answering never re-renders the question: the option buttons are marked in place and the
+     explanation is revealed under them, so the page does not jump. Moving to another question
+     rebuilds it and brings that question into view. */
   function runQuiz(host, questions, options) {
     options = options || {};
     let idx = 0;
     const answers = [];
-    host.innerHTML = '';
 
-    function render() {
+    function optionHtml(q, i, answered) {
+      let cls = 'opt';
+      let mark = '';
+      if (answered) {
+        if (i === q.a) { cls += ' right'; mark = '✓'; }
+        else if (i === answers[idx]) { cls += ' wrong'; mark = '✕'; }
+      }
+      return '<button class="' + cls + '" type="button" data-i="' + i + '"' + (answered ? ' disabled' : '') + '>' +
+        '<span class="onum">' + (i + 1) + '.</span><span>' + esc(q.opts[i]) + '</span>' +
+        (mark ? '<span class="mark">' + mark + '</span>' : '') + '</button>';
+    }
+
+    function render(bringIntoView) {
       const q = questions[idx];
       const answered = answers[idx] != null;
       const isLast = idx === questions.length - 1;
+      const restore = keepPlace(host, bringIntoView);
       host.innerHTML =
         '<div class="q-wrap">' +
         '<div class="q-num">السؤال ' + (idx + 1) + ' من ' + questions.length + '</div>' +
-        bar(((idx) / questions.length) * 100) +
+        bar((idx / questions.length) * 100) +
         '<h3 class="q-text mt">' + esc(q.q) + '</h3>' +
         (q.audio ? '<div class="q-audio">' + abtn(q.audio, { cls: 'lg', label: 'استمع' }) + '</div>' : '') +
-        '<div class="opts">' +
-        q.opts.map((o, i) => {
-          let cls = 'opt';
-          let mark = '';
-          if (answered) {
-            if (i === q.a) { cls += ' right'; mark = '✓'; }
-            else if (i === answers[idx]) { cls += ' wrong'; mark = '✕'; }
-          }
-          return '<button class="' + cls + '" type="button" data-i="' + i + '">' +
-            '<span class="onum">' + (i + 1) + '.</span><span>' + esc(o) + '</span>' +
-            (mark ? '<span class="mark">' + mark + '</span>' : '') + '</button>';
-        }).join('') +
+        '<div class="opts">' + q.opts.map((o, i) => optionHtml(q, i, answered)).join('') + '</div>' +
+        '<div class="q-after"' + (answered ? '' : ' hidden') + '>' +
+          '<div class="why"><b class="why-lead"></b><span class="why-text"></span></div>' +
+          '<div class="btn-row mt">' +
+            (idx > 0 ? '<button class="btn btn-ghost" type="button" data-nav="-1">السابق</button>' : '') +
+            '<button class="btn btn-primary" type="button" data-nav="1">' + (isLast ? 'عرض النتيجة' : 'التالي') + '</button>' +
+          '</div>' +
         '</div>' +
-        (answered ? '<div class="why"><b>' + (answers[idx] === q.a ? 'إجابة صحيحة. ' : 'الإجابة الصحيحة: ' + esc(q.opts[q.a]) + '. ') + '</b>' + esc(q.why || '') + '</div>' : '') +
-        '<div class="btn-row mt">' +
-        (idx > 0 ? '<button class="btn btn-ghost" type="button" data-nav="-1">السابق</button>' : '') +
-        (answered ? '<button class="btn btn-primary" type="button" data-nav="1">' + (isLast ? 'عرض النتيجة' : 'التالي') + '</button>' : '') +
-        '</div></div>';
+        '</div>';
+
+      if (answered) fillExplanation();
 
       $$('.opt', host).forEach((b) => b.addEventListener('click', () => {
         if (answers[idx] != null) return;
         answers[idx] = parseInt(b.getAttribute('data-i'), 10);
-        render();
+        markAnswered();
       }));
       $$('[data-nav]', host).forEach((b) => b.addEventListener('click', () => {
         const d = parseInt(b.getAttribute('data-nav'), 10);
         if (d > 0 && idx === questions.length - 1) return finish();
         idx = Math.max(0, Math.min(questions.length - 1, idx + d));
-        render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        render(true);
       }));
+      restore(bringIntoView);
+    }
+
+    /* mark the chosen option and reveal the explanation without touching the rest of the page */
+    function markAnswered() {
+      const q = questions[idx];
+      const btns = $$('.opt', host);
+      btns.forEach((b, i) => {
+        b.disabled = true;
+        b.classList.remove('sel');
+        if (i === q.a) { b.classList.add('right'); if (!b.querySelector('.mark')) b.insertAdjacentHTML('beforeend', '<span class="mark">✓</span>'); }
+        else if (i === answers[idx]) { b.classList.add('wrong'); if (!b.querySelector('.mark')) b.insertAdjacentHTML('beforeend', '<span class="mark">✕</span>'); }
+      });
+      const after = $('.q-after', host);
+      if (after) after.hidden = false;
+      fillExplanation();
+    }
+
+    function fillExplanation() {
+      const q = questions[idx];
+      const lead = $('.why-lead', host);
+      const text = $('.why-text', host);
+      if (!lead || !text) return;
+      lead.textContent = answers[idx] === q.a ? 'إجابة صحيحة. ' : 'الإجابة الصحيحة: ' + q.opts[q.a] + '. ';
+      text.textContent = q.why || '';
     }
 
     function finish() {
@@ -102,11 +149,11 @@
       const pass = options.pass == null ? 70 : options.pass;
       const ok = p >= pass;
       const wrong = questions.map((q, i) => ({ q, i })).filter((x) => answers[x.i] !== x.q.a);
+      const restore = keepPlace(host, true);
       host.innerHTML =
         '<div class="q-wrap center">' +
         '<div class="score-big ' + (ok ? 'pass' : 'fail') + '">' + p + '%</div>' +
-        '<p class="muted">' + correct + ' من ' + total + ' إجابة صحيحة' +
-        (pass ? ' — النجاح من ' + pass + '%' : '') + '</p>' +
+        '<p class="muted">' + correct + ' من ' + total + ' إجابة صحيحة' + (pass ? ' — النجاح من ' + pass + '%' : '') + '</p>' +
         '<div class="note ' + (ok ? '' : 'warn') + '">' + (ok ? 'أحسنت! لقد اجتزت هذا الاختبار.' : 'لم تصل إلى نسبة النجاح بعد. راجع الأخطاء ثم أعد المحاولة.') + '</div>' +
         (wrong.length ? '<div class="hr"></div><h3>راجع هذه الأخطاء</h3>' + wrong.map((x) =>
           '<div class="card pad-sm mb"><p><b>السؤال:</b> ' + esc(x.q.q) + '</p>' +
@@ -117,11 +164,12 @@
         '<button class="btn btn-primary" type="button" data-retry>أعد المحاولة</button>' +
         (options.backHref ? '<a class="btn btn-ghost" href="' + options.backHref + '">رجوع</a>' : '') +
         '</div></div>';
-      $('[data-retry]', host).addEventListener('click', () => { idx = 0; answers.length = 0; render(); });
+      $('[data-retry]', host).addEventListener('click', () => { idx = 0; answers.length = 0; render(true); });
+      restore(true);
       if (options.onFinish) options.onFinish(correct, total, p);
     }
 
-    render();
+    render(false);
   }
 
   /* word row used by the dictionary and topic lists */
@@ -144,5 +192,5 @@
   }
 
   window.ESS = window.ESS || {};
-  window.ESS.ui = { $, $$, esc, icon, toast, openSheet, closeSheet, abtn, bar, pct, runQuiz, wordRow };
+  window.ESS.ui = { $, $$, esc, icon, toast, openSheet, closeSheet, abtn, bar, pct, runQuiz, wordRow, keepPlace };
 })();
