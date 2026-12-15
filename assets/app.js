@@ -4,6 +4,8 @@
   const $ = U.$, $$ = U.$$, icon = U.icon, esc = U.esc;
   const view = $('#view');
 
+  const APP_VERSION = '1.4.0';
+
   const DATA_FILES = {
     levels: './assets/data/levels.json',
     alphabet: './assets/data/alphabet.json',
@@ -145,6 +147,16 @@
       wrap.innerHTML = '<h1>حدث خطأ في هذه الصفحة</h1><p class="muted">جرّب إعادة تحميل الصفحة أو العودة للرئيسية.</p><p><a class="btn btn-primary" href="#/">الرئيسية</a></p>';
       if (window.console) console.error(e);
     }
+    if (!window.ESS.profile.name()) {
+      const b = document.createElement('div');
+      b.className = 'wrap';
+      b.innerHTML = '<div class="note warn" style="display:flex;gap:10px;align-items:center;margin-bottom:12px">' +
+        '<span style="flex:1">اكتبي اسمك أو اللقب اللي تحبي نناديك بيه، وهيظهر في التشجيع.</span>' +
+        '<button class="btn btn-primary btn-sm" type="button" id="askNameBanner">أضيفي اسمك</button></div>';
+      view.insertBefore(b, view.firstChild);
+      const btn = b.querySelector('#askNameBanner');
+      if (btn) btn.addEventListener('click', () => window.ESS.profile.askName(true));
+    }
     markNav(hash);
     if (lastRoute !== hash) { window.scrollTo({ top: 0 }); lastRoute = hash; }
     document.title = titleFor(matched) + ' — ENGLISH STEP BY STEP';
@@ -201,6 +213,7 @@
   }
 
   window.ESS.render = render;
+  window.ESS.version = APP_VERSION;
   window.ESS.toast = U.toast;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

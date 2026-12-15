@@ -214,6 +214,10 @@
         '<p>الملف الصغير الذي يربط النصوص بالتسجيلات يُحمَّل مرة واحدة، والتسجيل نفسه لا يُحمَّل إلا عند الضغط عليه، ثم يبقى في ذاكرة المتصفح.</p>' +
         '<p>التسجيلات تعمل على أي جهاز، ولا تحتاج صوتًا إنجليزيًا مثبتًا في الهاتف، ولا أي خدمة مدفوعة.</p></div>' +
       '<div class="card mb"><h3 style="margin-top:0">مصادر التسجيلات والتراخيص</h3><div id="credits"><p class="muted">جارٍ تحميل قائمة المصادر…</p></div></div>' +
+      '<div class="card mb"><h3 style="margin-top:0">الإصدار والتحديث</h3>' +
+        '<p class="card-sub">إصدار الموقع على جهازك: <b id="appVer"></b></p>' +
+        '<div class="btn-row"><button class="btn btn-ghost btn-sm" type="button" id="checkUpdate">تحقّق من وجود تحديث</button></div>' +
+        '<p class="card-sub mt" id="updateMsg"></p></div>' +
       '<div class="card mb"><h3 style="margin-top:0">لا إعلانات ولا تتبّع</h3>' +
         '<p>لا يوجد في هذا الموقع أي إعلان، ولا شبكة إعلانات، ولا أدوات تحليل زيارات، ولا ملفات تتبّع، ولا حسابات. الصفحة ملفات ثابتة فقط.</p>' +
         '<p>عند الاتصال بالإنترنت تُحمّل الصفحة مرة واحدة، وكل تسجيل صوتي لا يُحمَّل إلا عند الضغط عليه (بين 10 و20 كيلوبايت تقريبًا)، ثم يبقى محفوظًا. ويمكنك تحميل كل شيء مرة واحدة من الزر أعلاه ليعمل الموقع بلا إنترنت.</p></div>' +
@@ -222,6 +226,25 @@
         '<p>الترجمات العربية للكلمات والأمثلة محتاجة مراجعة بشرية قبل اعتماد المستوى نهائيًا، والملف جاهز لذلك.</p></div>';
 
     window.ESS.offline.mount(host);
+    const verEl = host.querySelector('#appVer');
+    if (verEl) verEl.textContent = window.ESS.version || '—';
+    const cu = host.querySelector('#checkUpdate');
+    if (cu) cu.addEventListener('click', async () => {
+      const msg = host.querySelector('#updateMsg');
+      msg.textContent = 'جارٍ التحقق…';
+      try {
+        if ('serviceWorker' in navigator) {
+          const regs = await navigator.serviceWorker.getRegistrations();
+          for (const r of regs) { try { await r.update(); } catch (e) {} }
+        }
+        if ('caches' in window) {
+          const keys = await caches.keys();
+          for (const k of keys) { if (k !== 'ess-media-v1') await caches.delete(k); }
+        }
+        msg.textContent = 'تم التحقق. إن ظهرت نسخة أحدث فستصل بعد إعادة التحميل.';
+        setTimeout(() => location.reload(), 700);
+      } catch (e) { msg.textContent = 'تعذر التحقق الآن.'; }
+    });
     fetch('./docs/audio-meta.json').then((r) => r.json()).then((meta) => {
       const keys = Object.keys(meta);
       const wiki = keys.map((k) => meta[k]).filter((m) => m.source === 'wikimedia');

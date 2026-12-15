@@ -3,7 +3,7 @@
    - ess-shell-vX: the app itself (HTML, CSS, JS, content data). Versioned, replaced on update.
    - ess-media-v1: every audio clip. NEVER deleted, so a content update cannot throw the
      user back to needing the network for clips they already downloaded. */
-const VERSION = 'ess-shell-v1.3.0';
+const VERSION = 'ess-shell-v1.4.0';
 const MEDIA = 'ess-media-v1';
 const SHELL = [
   './',
@@ -68,9 +68,11 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // app shell and data: network first (so updates land), fall back to the cache offline
+  // app shell and data: network first with no HTTP cache (so a returning learner gets the new
+  // build at once), fall back to the cache when offline
+  const isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html');
   e.respondWith(
-    fetch(req).then((res) => {
+    fetch(req, isPage ? { cache: 'no-store' } : {}).then((res) => {
       const copy = res.clone();
       caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
       return res;
