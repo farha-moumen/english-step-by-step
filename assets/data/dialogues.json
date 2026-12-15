@@ -1,0 +1,152 @@
+{
+ "items": [
+  {
+   "id": "d1",
+   "n": 1,
+   "title": "التعارف",
+   "titleEn": "Greetings",
+   "intro": "أول محادثة في أي يوم: تحية وسؤال عن الحال. جرّب تمثيل الدورين.",
+   "lines": [
+    {
+     "spk": "A",
+     "en": "Hello! I am Sara.",
+     "ar": "مرحبًا! أنا سارة."
+    },
+    {
+     "spk": "B",
+     "en": "Hi, Sara! I am Omar. How are you?",
+     "ar": "أهلًا يا سارة! أنا عمر. كيف حالك؟"
+    },
+    {
+     "spk": "A",
+     "en": "I am fine, thank you. And you?",
+     "ar": "أنا بخير، شكرًا لك. وأنت؟"
+    },
+    {
+     "spk": "B",
+     "en": "I am fine too. Nice to meet you.",
+     "ar": "أنا بخير أيضًا. سعيد بلقائك."
+    },
+    {
+     "spk": "A",
+     "en": "Nice to meet you too. Goodbye!",
+     "ar": "وأنا سعيد بلقائك. إلى اللقاء!"
+    },
+    {
+     "spk": "B",
+     "en": "Goodbye!",
+     "ar": "إلى اللقاء!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "من الذي يبدأ التحية؟",
+     "opts": [
+      "سارة",
+      "عمر",
+      "المعلم",
+      "لا أحد"
+     ],
+     "a": 0,
+     "why": "السطر الأول لسارة: Hello! I am Sara."
+    },
+    {
+     "q": "ماذا يعني «Nice to meet you»؟",
+     "opts": [
+      "سعيد بلقائك",
+      "إلى اللقاء",
+      "كيف حالك",
+      "شكرًا لك"
+     ],
+     "a": 0,
+     "why": "تُقال عند أول لقاء بمعنى سعيد بمعرفتك."
+    },
+    {
+     "q": "كيف ردّت سارة على «How are you»؟",
+     "opts": [
+      "I am fine, thank you.",
+      "Goodbye!",
+      "My name is Sara.",
+      "I am from Egypt."
+     ],
+     "a": 0,
+     "why": "ردّت: I am fine, thank you. And you?"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "n": 2,
+   "title": "تقديم النفس",
+   "titleEn": "Introducing yourself",
+   "intro": "الاسم، البلد، والعمر: ثلاث معلومات تكفي لأول تعارف.",
+   "lines": [
+    {
+     "spk": "A",
+     "en": "What is your name?",
+     "ar": "ما اسمك؟"
+    },
+    {
+     "spk": "B",
+     "en": "My name is Lina. What is your name?",
+     "ar": "اسمي لينا. ما اسمك؟"
+    },
+    {
+     "spk": "A",
+     "en": "My name is Adam. Where are you from?",
+     "ar": "اسمي آدم. من أين أنت؟"
+    },
+    {
+     "spk": "B",
+     "en": "I am from Egypt. And you?",
+     "ar": "أنا من مصر. وأنت؟"
+    },
+    {
+     "spk": "A",
+     "en": "I am from Poland. How old are you?",
+     "ar": "أنا من بولندا. كم عمرك؟"
+    },
+    {
+     "spk": "B",
+     "en": "I am ten years old.",
+     "ar": "عمري عشر سنوات."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "من أين لينا؟",
+     "opts": [
+      "مصر",
+      "بولندا",
+      "سوريا",
+      "المغرب"
+     ],
+     "a": 0,
+     "why": "قالت: I am from Egypt."
+    },
+    {
+     "q": "كم عمر لينا؟",
+     "opts": [
+      "عشر سنوات",
+      "ست سنوات",
+      "تسع سنوات",
+      "خمس سنوات"
+     ],
+     "a": 0,
+     "why": "قالت: I am ten years old."
+    },
+    {
+     "q": "كيف نسأل عن الاسم؟",
+     "opts": [
+      "What is your name?",
+      "How old are you?",
+      "Where are you from?",
+      "How are you?"
+     ],
+     "a": 0,
+     "why": "What is your name? تعني ما اسمك."
+    }
+   ]
+  }
+ ]
+}

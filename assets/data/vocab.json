@@ -1,0 +1,2041 @@
+{
+ "topics": [
+  {
+   "id": "greetings",
+   "ar": "التحيات",
+   "emoji": "👋"
+  },
+  {
+   "id": "people",
+   "ar": "الأشخاص والتعارف",
+   "emoji": "🧑"
+  },
+  {
+   "id": "family",
+   "ar": "العائلة",
+   "emoji": "👨‍👩‍👧"
+  },
+  {
+   "id": "school",
+   "ar": "المدرسة",
+   "emoji": "🏫"
+  },
+  {
+   "id": "food",
+   "ar": "الطعام والشراب",
+   "emoji": "🍽️"
+  },
+  {
+   "id": "home",
+   "ar": "المنزل",
+   "emoji": "🏠"
+  },
+  {
+   "id": "clothes",
+   "ar": "الملابس",
+   "emoji": "👕"
+  },
+  {
+   "id": "colors",
+   "ar": "الألوان",
+   "emoji": "🎨"
+  },
+  {
+   "id": "numbers",
+   "ar": "الأرقام",
+   "emoji": "🔢"
+  },
+  {
+   "id": "time",
+   "ar": "الوقت",
+   "emoji": "⏰"
+  },
+  {
+   "id": "days",
+   "ar": "الأيام والشهور",
+   "emoji": "📅"
+  },
+  {
+   "id": "body",
+   "ar": "الجسم",
+   "emoji": "🧍"
+  },
+  {
+   "id": "health",
+   "ar": "الصحة",
+   "emoji": "🩺"
+  },
+  {
+   "id": "transport",
+   "ar": "المواصلات",
+   "emoji": "🚌"
+  },
+  {
+   "id": "travel",
+   "ar": "السفر",
+   "emoji": "✈️"
+  },
+  {
+   "id": "shopping",
+   "ar": "التسوق",
+   "emoji": "🛒"
+  },
+  {
+   "id": "work",
+   "ar": "العمل",
+   "emoji": "💼"
+  },
+  {
+   "id": "tech",
+   "ar": "التقنية",
+   "emoji": "💻"
+  },
+  {
+   "id": "feelings",
+   "ar": "المشاعر",
+   "emoji": "😊"
+  },
+  {
+   "id": "nature",
+   "ar": "الطبيعة",
+   "emoji": "🌳"
+  },
+  {
+   "id": "daily",
+   "ar": "الحياة اليومية",
+   "emoji": "🌤️"
+  }
+ ],
+ "words": [
+  {
+   "id": "hello",
+   "en": "hello",
+   "ar": "مرحبًا",
+   "pos": "تحية",
+   "ex": "Hello, how are you?",
+   "exAr": "مرحبًا، كيف حالك؟",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hi",
+   "en": "hi",
+   "ar": "أهلًا",
+   "pos": "تحية",
+   "ex": "Hi, Sara!",
+   "exAr": "أهلًا يا سارة!",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "goodbye",
+   "en": "goodbye",
+   "ar": "إلى اللقاء",
+   "pos": "تحية",
+   "ex": "Goodbye, see you tomorrow.",
+   "exAr": "إلى اللقاء، أراك غدًا.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "please",
+   "en": "please",
+   "ar": "من فضلك",
+   "pos": "عبارة",
+   "ex": "Please sit down.",
+   "exAr": "من فضلك اجلس.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "thank-you",
+   "en": "thank you",
+   "ar": "شكرًا لك",
+   "pos": "عبارة",
+   "ex": "Thank you for the water.",
+   "exAr": "شكرًا لك على الماء.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sorry",
+   "en": "sorry",
+   "ar": "آسف / معذرة",
+   "pos": "عبارة",
+   "ex": "Sorry, I am late.",
+   "exAr": "معذرة، أنا متأخر.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "yes",
+   "en": "yes",
+   "ar": "نعم",
+   "pos": "عبارة",
+   "ex": "Yes, I am a student.",
+   "exAr": "نعم، أنا طالب.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "no",
+   "en": "no",
+   "ar": "لا",
+   "pos": "عبارة",
+   "ex": "No, thank you.",
+   "exAr": "لا، شكرًا.",
+   "topic": "greetings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "name",
+   "en": "name",
+   "ar": "اسم",
+   "pos": "اسم",
+   "ex": "My name is Omar.",
+   "exAr": "اسمي عمر.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "friend",
+   "en": "friend",
+   "ar": "صديق",
+   "pos": "اسم",
+   "ex": "He is my friend.",
+   "exAr": "هو صديقي.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "boy",
+   "en": "boy",
+   "ar": "ولد",
+   "pos": "اسم",
+   "ex": "The boy is at school.",
+   "exAr": "الولد في المدرسة.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "girl",
+   "en": "girl",
+   "ar": "بنت",
+   "pos": "اسم",
+   "ex": "The girl has a red bag.",
+   "exAr": "البنت عندها حقيبة حمراء.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "man",
+   "en": "man",
+   "ar": "رجل",
+   "pos": "اسم",
+   "ex": "That man is a teacher.",
+   "exAr": "ذلك الرجل معلم.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "woman",
+   "en": "woman",
+   "ar": "امرأة",
+   "pos": "اسم",
+   "ex": "The woman is a doctor.",
+   "exAr": "المرأة طبيبة.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "person",
+   "en": "person",
+   "ar": "شخص",
+   "pos": "اسم",
+   "ex": "She is a kind person.",
+   "exAr": "هي شخص طيب.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "people",
+   "en": "people",
+   "ar": "ناس",
+   "pos": "اسم",
+   "ex": "Many people live here.",
+   "exAr": "كثير من الناس يعيشون هنا.",
+   "topic": "people",
+   "level": "pre-a1"
+  },
+  {
+   "id": "family",
+   "en": "family",
+   "ar": "عائلة",
+   "pos": "اسم",
+   "ex": "I love my family.",
+   "exAr": "أحب عائلتي.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "mother",
+   "en": "mother",
+   "ar": "أم",
+   "pos": "اسم",
+   "ex": "My mother cooks every day.",
+   "exAr": "أمي تطبخ كل يوم.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "father",
+   "en": "father",
+   "ar": "أب",
+   "pos": "اسم",
+   "ex": "My father works in a bank.",
+   "exAr": "أبي يعمل في بنك.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sister",
+   "en": "sister",
+   "ar": "أخت",
+   "pos": "اسم",
+   "ex": "I have one sister.",
+   "exAr": "عندي أخت واحدة.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "brother",
+   "en": "brother",
+   "ar": "أخ",
+   "pos": "اسم",
+   "ex": "My brother is ten years old.",
+   "exAr": "أخي عمره عشر سنوات.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "son",
+   "en": "son",
+   "ar": "ابن",
+   "pos": "اسم",
+   "ex": "Their son is a baby.",
+   "exAr": "ابنهما طفل صغير.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "daughter",
+   "en": "daughter",
+   "ar": "ابنة",
+   "pos": "اسم",
+   "ex": "Her daughter goes to school.",
+   "exAr": "ابنتها تذهب إلى المدرسة.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "baby",
+   "en": "baby",
+   "ar": "طفل رضيع",
+   "pos": "اسم",
+   "ex": "The baby is sleeping.",
+   "exAr": "الطفل نائم.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "grandmother",
+   "en": "grandmother",
+   "ar": "جدة",
+   "pos": "اسم",
+   "ex": "My grandmother lives with us.",
+   "exAr": "جدتي تعيش معنا.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "grandfather",
+   "en": "grandfather",
+   "ar": "جد",
+   "pos": "اسم",
+   "ex": "My grandfather tells stories.",
+   "exAr": "جدي يحكي القصص.",
+   "topic": "family",
+   "level": "pre-a1"
+  },
+  {
+   "id": "school",
+   "en": "school",
+   "ar": "مدرسة",
+   "pos": "اسم",
+   "ex": "I go to school by bus.",
+   "exAr": "أذهب إلى المدرسة بالأتوبيس.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "teacher",
+   "en": "teacher",
+   "ar": "معلم",
+   "pos": "اسم",
+   "ex": "The teacher is very kind.",
+   "exAr": "المعلم طيب جدًا.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "student",
+   "en": "student",
+   "ar": "طالب",
+   "pos": "اسم",
+   "ex": "She is a good student.",
+   "exAr": "هي طالبة جيدة.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "book",
+   "en": "book",
+   "ar": "كتاب",
+   "pos": "اسم",
+   "ex": "This book is interesting.",
+   "exAr": "هذا الكتاب ممتع.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "pen",
+   "en": "pen",
+   "ar": "قلم",
+   "pos": "اسم",
+   "ex": "I need a blue pen.",
+   "exAr": "أحتاج قلمًا أزرق.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "pencil",
+   "en": "pencil",
+   "ar": "قلم رصاص",
+   "pos": "اسم",
+   "ex": "Write with a pencil.",
+   "exAr": "اكتب بقلم الرصاص.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "classroom",
+   "en": "classroom",
+   "ar": "فصل دراسي",
+   "pos": "اسم",
+   "ex": "The classroom is big.",
+   "exAr": "الفصل الدراسي كبير.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "lesson",
+   "en": "lesson",
+   "ar": "درس",
+   "pos": "اسم",
+   "ex": "The lesson starts at nine.",
+   "exAr": "الدرس يبدأ في التاسعة.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "homework",
+   "en": "homework",
+   "ar": "واجب منزلي",
+   "pos": "اسم",
+   "ex": "I do my homework at night.",
+   "exAr": "أعمل واجبي المنزلي في الليل.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "exam",
+   "en": "exam",
+   "ar": "امتحان",
+   "pos": "اسم",
+   "ex": "The exam is on Monday.",
+   "exAr": "الامتحان يوم الاثنين.",
+   "topic": "school",
+   "level": "pre-a1"
+  },
+  {
+   "id": "bread",
+   "en": "bread",
+   "ar": "خبز",
+   "pos": "اسم",
+   "ex": "I eat bread in the morning.",
+   "exAr": "آكل الخبز في الصباح.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "water",
+   "en": "water",
+   "ar": "ماء",
+   "pos": "اسم",
+   "ex": "Please give me water.",
+   "exAr": "من فضلك أعطني ماءً.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "milk",
+   "en": "milk",
+   "ar": "حليب",
+   "pos": "اسم",
+   "ex": "The children drink milk.",
+   "exAr": "الأطفال يشربون الحليب.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tea",
+   "en": "tea",
+   "ar": "شاي",
+   "pos": "اسم",
+   "ex": "My mother likes tea.",
+   "exAr": "أمي تحب الشاي.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "coffee",
+   "en": "coffee",
+   "ar": "قهوة",
+   "pos": "اسم",
+   "ex": "He drinks coffee every morning.",
+   "exAr": "هو يشرب القهوة كل صباح.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "rice",
+   "en": "rice",
+   "ar": "أرز",
+   "pos": "اسم",
+   "ex": "We eat rice with meat.",
+   "exAr": "نأكل الأرز مع اللحم.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "egg",
+   "en": "egg",
+   "ar": "بيضة",
+   "pos": "اسم",
+   "ex": "I want two eggs.",
+   "exAr": "أريد بيضتين.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "apple",
+   "en": "apple",
+   "ar": "تفاحة",
+   "pos": "اسم",
+   "ex": "This apple is red.",
+   "exAr": "هذه التفاحة حمراء.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "meat",
+   "en": "meat",
+   "ar": "لحم",
+   "pos": "اسم",
+   "ex": "The meat is very hot.",
+   "exAr": "اللحم ساخن جدًا.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "cheese",
+   "en": "cheese",
+   "ar": "جبن",
+   "pos": "اسم",
+   "ex": "I like cheese on bread.",
+   "exAr": "أحب الجبن على الخبز.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sugar",
+   "en": "sugar",
+   "ar": "سكر",
+   "pos": "اسم",
+   "ex": "No sugar, please.",
+   "exAr": "بلا سكر، من فضلك.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "salt",
+   "en": "salt",
+   "ar": "ملح",
+   "pos": "اسم",
+   "ex": "The soup needs salt.",
+   "exAr": "الحساء يحتاج ملحًا.",
+   "topic": "food",
+   "level": "pre-a1"
+  },
+  {
+   "id": "house",
+   "en": "house",
+   "ar": "منزل",
+   "pos": "اسم",
+   "ex": "Our house is small.",
+   "exAr": "منزلنا صغير.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "door",
+   "en": "door",
+   "ar": "باب",
+   "pos": "اسم",
+   "ex": "Please close the door.",
+   "exAr": "من فضلك أغلق الباب.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "window",
+   "en": "window",
+   "ar": "نافذة",
+   "pos": "اسم",
+   "ex": "Open the window, please.",
+   "exAr": "افتح النافذة، من فضلك.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "table",
+   "en": "table",
+   "ar": "طاولة",
+   "pos": "اسم",
+   "ex": "The book is on the table.",
+   "exAr": "الكتاب على الطاولة.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "chair",
+   "en": "chair",
+   "ar": "كرسي",
+   "pos": "اسم",
+   "ex": "Sit on this chair.",
+   "exAr": "اجلس على هذا الكرسي.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "bed",
+   "en": "bed",
+   "ar": "سرير",
+   "pos": "اسم",
+   "ex": "The cat is under the bed.",
+   "exAr": "القطة تحت السرير.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "room",
+   "en": "room",
+   "ar": "غرفة",
+   "pos": "اسم",
+   "ex": "My room is very clean.",
+   "exAr": "غرفتي نظيفة جدًا.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "kitchen",
+   "en": "kitchen",
+   "ar": "مطبخ",
+   "pos": "اسم",
+   "ex": "Mother is in the kitchen.",
+   "exAr": "أمي في المطبخ.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "key",
+   "en": "key",
+   "ar": "مفتاح",
+   "pos": "اسم",
+   "ex": "I lost my key.",
+   "exAr": "فقدت مفتاحي.",
+   "topic": "home",
+   "level": "pre-a1"
+  },
+  {
+   "id": "shirt",
+   "en": "shirt",
+   "ar": "قميص",
+   "pos": "اسم",
+   "ex": "This shirt is white.",
+   "exAr": "هذا القميص أبيض.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "shoes",
+   "en": "shoes",
+   "ar": "حذاء",
+   "pos": "اسم",
+   "ex": "My shoes are black.",
+   "exAr": "حذائي أسود.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "dress",
+   "en": "dress",
+   "ar": "فستان",
+   "pos": "اسم",
+   "ex": "She has a new dress.",
+   "exAr": "عندها فستان جديد.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "trousers",
+   "en": "trousers",
+   "ar": "بنطلون",
+   "pos": "اسم",
+   "ex": "These trousers are long.",
+   "exAr": "هذا البنطلون طويل.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hat",
+   "en": "hat",
+   "ar": "قبعة",
+   "pos": "اسم",
+   "ex": "He wears a hat in summer.",
+   "exAr": "هو يلبس قبعة في الصيف.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "jacket",
+   "en": "jacket",
+   "ar": "جاكيت",
+   "pos": "اسم",
+   "ex": "Take your jacket, it is cold.",
+   "exAr": "خذ جاكيتك، الجو بارد.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "socks",
+   "en": "socks",
+   "ar": "جوارب",
+   "pos": "اسم",
+   "ex": "I need clean socks.",
+   "exAr": "أحتاج جوارب نظيفة.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "bag",
+   "en": "bag",
+   "ar": "حقيبة",
+   "pos": "اسم",
+   "ex": "My bag is heavy.",
+   "exAr": "حقيبتي ثقيلة.",
+   "topic": "clothes",
+   "level": "pre-a1"
+  },
+  {
+   "id": "red",
+   "en": "red",
+   "ar": "أحمر",
+   "pos": "صفة",
+   "ex": "The car is red.",
+   "exAr": "السيارة حمراء.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "blue",
+   "en": "blue",
+   "ar": "أزرق",
+   "pos": "صفة",
+   "ex": "The sky is blue.",
+   "exAr": "السماء زرقاء.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "green",
+   "en": "green",
+   "ar": "أخضر",
+   "pos": "صفة",
+   "ex": "The tree is green.",
+   "exAr": "الشجرة خضراء.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "yellow",
+   "en": "yellow",
+   "ar": "أصفر",
+   "pos": "صفة",
+   "ex": "The sun is yellow.",
+   "exAr": "الشمس صفراء.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "black",
+   "en": "black",
+   "ar": "أسود",
+   "pos": "صفة",
+   "ex": "I have a black cat.",
+   "exAr": "عندي قطة سوداء.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "white",
+   "en": "white",
+   "ar": "أبيض",
+   "pos": "صفة",
+   "ex": "Milk is white.",
+   "exAr": "الحليب أبيض.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "orange",
+   "en": "orange",
+   "ar": "برتقالي",
+   "pos": "صفة",
+   "ex": "Her bag is orange.",
+   "exAr": "حقيبتها برتقالية.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "brown",
+   "en": "brown",
+   "ar": "بني",
+   "pos": "صفة",
+   "ex": "The door is brown.",
+   "exAr": "الباب بني.",
+   "topic": "colors",
+   "level": "pre-a1"
+  },
+  {
+   "id": "one",
+   "en": "one",
+   "ar": "واحد",
+   "pos": "عدد",
+   "ex": "I have one brother.",
+   "exAr": "عندي أخ واحد.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "two",
+   "en": "two",
+   "ar": "اثنان",
+   "pos": "عدد",
+   "ex": "Two boys are here.",
+   "exAr": "ولدان هنا.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "three",
+   "en": "three",
+   "ar": "ثلاثة",
+   "pos": "عدد",
+   "ex": "I see three birds.",
+   "exAr": "أرى ثلاثة طيور.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "four",
+   "en": "four",
+   "ar": "أربعة",
+   "pos": "عدد",
+   "ex": "The table has four chairs.",
+   "exAr": "الطاولة لها أربعة كراسي.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "five",
+   "en": "five",
+   "ar": "خمسة",
+   "pos": "عدد",
+   "ex": "Five books are on the table.",
+   "exAr": "خمسة كتب على الطاولة.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "six",
+   "en": "six",
+   "ar": "ستة",
+   "pos": "عدد",
+   "ex": "My sister is six.",
+   "exAr": "أختي عمرها ست سنوات.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "seven",
+   "en": "seven",
+   "ar": "سبعة",
+   "pos": "عدد",
+   "ex": "A week has seven days.",
+   "exAr": "الأسبوع فيه سبعة أيام.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "eight",
+   "en": "eight",
+   "ar": "ثمانية",
+   "pos": "عدد",
+   "ex": "He works eight hours.",
+   "exAr": "هو يعمل ثماني ساعات.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "nine",
+   "en": "nine",
+   "ar": "تسعة",
+   "pos": "عدد",
+   "ex": "The lesson starts at nine.",
+   "exAr": "الدرس يبدأ في التاسعة.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "ten",
+   "en": "ten",
+   "ar": "عشرة",
+   "pos": "عدد",
+   "ex": "I have ten fingers.",
+   "exAr": "عندي عشرة أصابع.",
+   "topic": "numbers",
+   "level": "pre-a1"
+  },
+  {
+   "id": "time",
+   "en": "time",
+   "ar": "وقت",
+   "pos": "اسم",
+   "ex": "What time is it?",
+   "exAr": "كم الساعة؟",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hour",
+   "en": "hour",
+   "ar": "ساعة (مدة)",
+   "pos": "اسم",
+   "ex": "I study for one hour.",
+   "exAr": "أدرس لمدة ساعة.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "minute",
+   "en": "minute",
+   "ar": "دقيقة",
+   "pos": "اسم",
+   "ex": "Wait one minute, please.",
+   "exAr": "انتظر دقيقة، من فضلك.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "day",
+   "en": "day",
+   "ar": "يوم",
+   "pos": "اسم",
+   "ex": "Have a nice day!",
+   "exAr": "يومًا سعيدًا!",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "week",
+   "en": "week",
+   "ar": "أسبوع",
+   "pos": "اسم",
+   "ex": "See you next week.",
+   "exAr": "أراك الأسبوع القادم.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "month",
+   "en": "month",
+   "ar": "شهر",
+   "pos": "اسم",
+   "ex": "This month is cold.",
+   "exAr": "هذا الشهر بارد.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "year",
+   "en": "year",
+   "ar": "سنة",
+   "pos": "اسم",
+   "ex": "Happy new year!",
+   "exAr": "سنة جديدة سعيدة!",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "today",
+   "en": "today",
+   "ar": "اليوم",
+   "pos": "ظرف",
+   "ex": "Today is Sunday.",
+   "exAr": "اليوم الأحد.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tomorrow",
+   "en": "tomorrow",
+   "ar": "غدًا",
+   "pos": "ظرف",
+   "ex": "I will call you tomorrow.",
+   "exAr": "سأتصل بك غدًا.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "yesterday",
+   "en": "yesterday",
+   "ar": "أمس",
+   "pos": "ظرف",
+   "ex": "Yesterday was hot.",
+   "exAr": "أمس كان حارًا.",
+   "topic": "time",
+   "level": "pre-a1"
+  },
+  {
+   "id": "monday",
+   "en": "Monday",
+   "ar": "الاثنين",
+   "pos": "اسم",
+   "ex": "We study on Monday.",
+   "exAr": "ندرس يوم الاثنين.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tuesday",
+   "en": "Tuesday",
+   "ar": "الثلاثاء",
+   "pos": "اسم",
+   "ex": "The exam is on Tuesday.",
+   "exAr": "الامتحان يوم الثلاثاء.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "wednesday",
+   "en": "Wednesday",
+   "ar": "الأربعاء",
+   "pos": "اسم",
+   "ex": "Wednesday is a busy day.",
+   "exAr": "الأربعاء يوم مزدحم.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "thursday",
+   "en": "Thursday",
+   "ar": "الخميس",
+   "pos": "اسم",
+   "ex": "I work on Thursday.",
+   "exAr": "أعمل يوم الخميس.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "friday",
+   "en": "Friday",
+   "ar": "الجمعة",
+   "pos": "اسم",
+   "ex": "Friday is my favourite day.",
+   "exAr": "الجمعة يومي المفضل.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "saturday",
+   "en": "Saturday",
+   "ar": "السبت",
+   "pos": "اسم",
+   "ex": "We go shopping on Saturday.",
+   "exAr": "نذهب للتسوق يوم السبت.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sunday",
+   "en": "Sunday",
+   "ar": "الأحد",
+   "pos": "اسم",
+   "ex": "Sunday is a rest day.",
+   "exAr": "الأحد يوم راحة.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "january",
+   "en": "January",
+   "ar": "يناير",
+   "pos": "اسم",
+   "ex": "January is the first month.",
+   "exAr": "يناير هو الشهر الأول.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "february",
+   "en": "February",
+   "ar": "فبراير",
+   "pos": "اسم",
+   "ex": "February is short.",
+   "exAr": "فبراير شهر قصير.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "march",
+   "en": "March",
+   "ar": "مارس",
+   "pos": "اسم",
+   "ex": "March comes after February.",
+   "exAr": "مارس يأتي بعد فبراير.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "april",
+   "en": "April",
+   "ar": "أبريل",
+   "pos": "اسم",
+   "ex": "It rains a lot in April.",
+   "exAr": "تمطر كثيرًا في أبريل.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "may",
+   "en": "May",
+   "ar": "مايو",
+   "pos": "اسم",
+   "ex": "May is a beautiful month.",
+   "exAr": "مايو شهر جميل.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "june",
+   "en": "June",
+   "ar": "يونيو",
+   "pos": "اسم",
+   "ex": "Summer starts in June.",
+   "exAr": "الصيف يبدأ في يونيو.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "july",
+   "en": "July",
+   "ar": "يوليو",
+   "pos": "اسم",
+   "ex": "July is very hot.",
+   "exAr": "يوليو حار جدًا.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "august",
+   "en": "August",
+   "ar": "أغسطس",
+   "pos": "اسم",
+   "ex": "We travel in August.",
+   "exAr": "نسافر في أغسطس.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "september",
+   "en": "September",
+   "ar": "سبتمبر",
+   "pos": "اسم",
+   "ex": "School starts in September.",
+   "exAr": "المدرسة تبدأ في سبتمبر.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "october",
+   "en": "October",
+   "ar": "أكتوبر",
+   "pos": "اسم",
+   "ex": "October is cool.",
+   "exAr": "أكتوبر بارد قليلًا.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "november",
+   "en": "November",
+   "ar": "نوفمبر",
+   "pos": "اسم",
+   "ex": "My birthday is in November.",
+   "exAr": "عيد ميلادي في نوفمبر.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "december",
+   "en": "December",
+   "ar": "ديسمبر",
+   "pos": "اسم",
+   "ex": "December is the last month.",
+   "exAr": "ديسمبر هو الشهر الأخير.",
+   "topic": "days",
+   "level": "pre-a1"
+  },
+  {
+   "id": "head",
+   "en": "head",
+   "ar": "رأس",
+   "pos": "اسم",
+   "ex": "My head hurts.",
+   "exAr": "رأسي يؤلمني.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "eye",
+   "en": "eye",
+   "ar": "عين",
+   "pos": "اسم",
+   "ex": "Close your eyes.",
+   "exAr": "أغلق عينيك.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "ear",
+   "en": "ear",
+   "ar": "أذن",
+   "pos": "اسم",
+   "ex": "I hear with my ears.",
+   "exAr": "أسمع بأذنيّ.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "nose",
+   "en": "nose",
+   "ar": "أنف",
+   "pos": "اسم",
+   "ex": "The dog has a small nose.",
+   "exAr": "الكلب له أنف صغير.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "mouth",
+   "en": "mouth",
+   "ar": "فم",
+   "pos": "اسم",
+   "ex": "Open your mouth, please.",
+   "exAr": "افتح فمك، من فضلك.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hand",
+   "en": "hand",
+   "ar": "يد",
+   "pos": "اسم",
+   "ex": "Wash your hands.",
+   "exAr": "اغسل يديك.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "foot",
+   "en": "foot",
+   "ar": "قدم",
+   "pos": "اسم",
+   "ex": "My foot is cold.",
+   "exAr": "قدمي باردة.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hair",
+   "en": "hair",
+   "ar": "شعر",
+   "pos": "اسم",
+   "ex": "Her hair is long.",
+   "exAr": "شعرها طويل.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tooth",
+   "en": "tooth",
+   "ar": "سن",
+   "pos": "اسم",
+   "ex": "My tooth hurts.",
+   "exAr": "سني يؤلمني.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "face",
+   "en": "face",
+   "ar": "وجه",
+   "pos": "اسم",
+   "ex": "Wash your face.",
+   "exAr": "اغسل وجهك.",
+   "topic": "body",
+   "level": "pre-a1"
+  },
+  {
+   "id": "doctor",
+   "en": "doctor",
+   "ar": "طبيب",
+   "pos": "اسم",
+   "ex": "The doctor is here.",
+   "exAr": "الطبيب هنا.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "medicine",
+   "en": "medicine",
+   "ar": "دواء",
+   "pos": "اسم",
+   "ex": "Take this medicine.",
+   "exAr": "خذ هذا الدواء.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sick",
+   "en": "sick",
+   "ar": "مريض",
+   "pos": "صفة",
+   "ex": "I am sick today.",
+   "exAr": "أنا مريض اليوم.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hospital",
+   "en": "hospital",
+   "ar": "مستشفى",
+   "pos": "اسم",
+   "ex": "The hospital is near.",
+   "exAr": "المستشفى قريب.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "pain",
+   "en": "pain",
+   "ar": "ألم",
+   "pos": "اسم",
+   "ex": "I have a pain in my back.",
+   "exAr": "عندي ألم في ظهري.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "healthy",
+   "en": "healthy",
+   "ar": "صحي",
+   "pos": "صفة",
+   "ex": "Fruit is healthy.",
+   "exAr": "الفاكهة صحية.",
+   "topic": "health",
+   "level": "pre-a1"
+  },
+  {
+   "id": "car",
+   "en": "car",
+   "ar": "سيارة",
+   "pos": "اسم",
+   "ex": "My father has a new car.",
+   "exAr": "أبي عنده سيارة جديدة.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "bus",
+   "en": "bus",
+   "ar": "أتوبيس",
+   "pos": "اسم",
+   "ex": "The bus is late.",
+   "exAr": "الأتوبيس متأخر.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "train",
+   "en": "train",
+   "ar": "قطار",
+   "pos": "اسم",
+   "ex": "The train is fast.",
+   "exAr": "القطار سريع.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "bike",
+   "en": "bike",
+   "ar": "دراجة",
+   "pos": "اسم",
+   "ex": "I ride my bike to school.",
+   "exAr": "أركب دراجتي إلى المدرسة.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "plane",
+   "en": "plane",
+   "ar": "طائرة",
+   "pos": "اسم",
+   "ex": "The plane is in the sky.",
+   "exAr": "الطائرة في السماء.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "taxi",
+   "en": "taxi",
+   "ar": "تاكسي",
+   "pos": "اسم",
+   "ex": "We took a taxi home.",
+   "exAr": "أخذنا تاكسي إلى المنزل.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "road",
+   "en": "road",
+   "ar": "طريق",
+   "pos": "اسم",
+   "ex": "The road is long.",
+   "exAr": "الطريق طويل.",
+   "topic": "transport",
+   "level": "pre-a1"
+  },
+  {
+   "id": "airport",
+   "en": "airport",
+   "ar": "مطار",
+   "pos": "اسم",
+   "ex": "The airport is far from here.",
+   "exAr": "المطار بعيد من هنا.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "ticket",
+   "en": "ticket",
+   "ar": "تذكرة",
+   "pos": "اسم",
+   "ex": "I bought a ticket.",
+   "exAr": "اشتريت تذكرة.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "passport",
+   "en": "passport",
+   "ar": "جواز سفر",
+   "pos": "اسم",
+   "ex": "Where is your passport?",
+   "exAr": "أين جواز سفرك؟",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hotel",
+   "en": "hotel",
+   "ar": "فندق",
+   "pos": "اسم",
+   "ex": "Our hotel is near the sea.",
+   "exAr": "فندقنا قريب من البحر.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "luggage",
+   "en": "luggage",
+   "ar": "أمتعة",
+   "pos": "اسم",
+   "ex": "My luggage is heavy.",
+   "exAr": "أمتعتي ثقيلة.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "map",
+   "en": "map",
+   "ar": "خريطة",
+   "pos": "اسم",
+   "ex": "Look at the map.",
+   "exAr": "انظر إلى الخريطة.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "trip",
+   "en": "trip",
+   "ar": "رحلة",
+   "pos": "اسم",
+   "ex": "The trip was very nice.",
+   "exAr": "الرحلة كانت جميلة جدًا.",
+   "topic": "travel",
+   "level": "pre-a1"
+  },
+  {
+   "id": "shop",
+   "en": "shop",
+   "ar": "متجر",
+   "pos": "اسم",
+   "ex": "The shop opens at nine.",
+   "exAr": "المتجر يفتح في التاسعة.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "money",
+   "en": "money",
+   "ar": "مال",
+   "pos": "اسم",
+   "ex": "I have no money today.",
+   "exAr": "ليس عندي مال اليوم.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "price",
+   "en": "price",
+   "ar": "سعر",
+   "pos": "اسم",
+   "ex": "What is the price?",
+   "exAr": "ما هو السعر؟",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "buy",
+   "en": "buy",
+   "ar": "يشتري",
+   "pos": "فعل",
+   "ex": "I want to buy this book.",
+   "exAr": "أريد شراء هذا الكتاب.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "cheap",
+   "en": "cheap",
+   "ar": "رخيص",
+   "pos": "صفة",
+   "ex": "This bag is cheap.",
+   "exAr": "هذه الحقيبة رخيصة.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "expensive",
+   "en": "expensive",
+   "ar": "غالي",
+   "pos": "صفة",
+   "ex": "That car is expensive.",
+   "exAr": "تلك السيارة غالية.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "pay",
+   "en": "pay",
+   "ar": "يدفع",
+   "pos": "فعل",
+   "ex": "I will pay by card.",
+   "exAr": "سأدفع بالبطاقة.",
+   "topic": "shopping",
+   "level": "pre-a1"
+  },
+  {
+   "id": "work",
+   "en": "work",
+   "ar": "يعمل",
+   "pos": "فعل",
+   "ex": "I work in a school.",
+   "exAr": "أعمل في مدرسة.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "job",
+   "en": "job",
+   "ar": "وظيفة",
+   "pos": "اسم",
+   "ex": "She has a new job.",
+   "exAr": "عندها وظيفة جديدة.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "office",
+   "en": "office",
+   "ar": "مكتب",
+   "pos": "اسم",
+   "ex": "The office is closed today.",
+   "exAr": "المكتب مغلق اليوم.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "manager",
+   "en": "manager",
+   "ar": "مدير",
+   "pos": "اسم",
+   "ex": "The manager is busy.",
+   "exAr": "المدير مشغول.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "salary",
+   "en": "salary",
+   "ar": "راتب",
+   "pos": "اسم",
+   "ex": "He gets his salary on Friday.",
+   "exAr": "يستلم راتبه يوم الجمعة.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "meeting",
+   "en": "meeting",
+   "ar": "اجتماع",
+   "pos": "اسم",
+   "ex": "The meeting starts at ten.",
+   "exAr": "الاجتماع يبدأ في العاشرة.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "company",
+   "en": "company",
+   "ar": "شركة",
+   "pos": "اسم",
+   "ex": "My company is small.",
+   "exAr": "شركتي صغيرة.",
+   "topic": "work",
+   "level": "pre-a1"
+  },
+  {
+   "id": "phone",
+   "en": "phone",
+   "ar": "هاتف",
+   "pos": "اسم",
+   "ex": "My phone is new.",
+   "exAr": "هاتفي جديد.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "computer",
+   "en": "computer",
+   "ar": "حاسوب",
+   "pos": "اسم",
+   "ex": "I work on my computer.",
+   "exAr": "أعمل على حاسوبي.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "internet",
+   "en": "internet",
+   "ar": "إنترنت",
+   "pos": "اسم",
+   "ex": "The internet is slow.",
+   "exAr": "الإنترنت بطيء.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "email",
+   "en": "email",
+   "ar": "بريد إلكتروني",
+   "pos": "اسم",
+   "ex": "Send me an email.",
+   "exAr": "أرسل لي بريدًا إلكترونيًا.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "message",
+   "en": "message",
+   "ar": "رسالة",
+   "pos": "اسم",
+   "ex": "I got your message.",
+   "exAr": "وصلتني رسالتك.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "screen",
+   "en": "screen",
+   "ar": "شاشة",
+   "pos": "اسم",
+   "ex": "The screen is bright.",
+   "exAr": "الشاشة ساطعة.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "photo",
+   "en": "photo",
+   "ar": "صورة",
+   "pos": "اسم",
+   "ex": "This photo is beautiful.",
+   "exAr": "هذه الصورة جميلة.",
+   "topic": "tech",
+   "level": "pre-a1"
+  },
+  {
+   "id": "happy",
+   "en": "happy",
+   "ar": "سعيد",
+   "pos": "صفة",
+   "ex": "I am happy today.",
+   "exAr": "أنا سعيد اليوم.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sad",
+   "en": "sad",
+   "ar": "حزين",
+   "pos": "صفة",
+   "ex": "She looks sad.",
+   "exAr": "تبدو حزينة.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "angry",
+   "en": "angry",
+   "ar": "غاضب",
+   "pos": "صفة",
+   "ex": "My father is angry.",
+   "exAr": "أبي غاضب.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tired",
+   "en": "tired",
+   "ar": "متعب",
+   "pos": "صفة",
+   "ex": "I am very tired.",
+   "exAr": "أنا متعب جدًا.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "hungry",
+   "en": "hungry",
+   "ar": "جائع",
+   "pos": "صفة",
+   "ex": "The baby is hungry.",
+   "exAr": "الطفل جائع.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "thirsty",
+   "en": "thirsty",
+   "ar": "عطشان",
+   "pos": "صفة",
+   "ex": "I am thirsty.",
+   "exAr": "أنا عطشان.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "afraid",
+   "en": "afraid",
+   "ar": "خائف",
+   "pos": "صفة",
+   "ex": "The dog is afraid.",
+   "exAr": "الكلب خائف.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "love",
+   "en": "love",
+   "ar": "حب / يحب",
+   "pos": "فعل",
+   "ex": "I love my family.",
+   "exAr": "أحب عائلتي.",
+   "topic": "feelings",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sun",
+   "en": "sun",
+   "ar": "شمس",
+   "pos": "اسم",
+   "ex": "The sun is hot today.",
+   "exAr": "الشمس حارة اليوم.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "moon",
+   "en": "moon",
+   "ar": "قمر",
+   "pos": "اسم",
+   "ex": "The moon is bright.",
+   "exAr": "القمر ساطع.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "star",
+   "en": "star",
+   "ar": "نجمة",
+   "pos": "اسم",
+   "ex": "I see a star.",
+   "exAr": "أرى نجمة.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "tree",
+   "en": "tree",
+   "ar": "شجرة",
+   "pos": "اسم",
+   "ex": "The tree is very old.",
+   "exAr": "الشجرة قديمة جدًا.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "flower",
+   "en": "flower",
+   "ar": "زهرة",
+   "pos": "اسم",
+   "ex": "This flower is yellow.",
+   "exAr": "هذه الزهرة صفراء.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "rain",
+   "en": "rain",
+   "ar": "مطر",
+   "pos": "اسم",
+   "ex": "The rain is heavy.",
+   "exAr": "المطر غزير.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sky",
+   "en": "sky",
+   "ar": "سماء",
+   "pos": "اسم",
+   "ex": "The sky is clear.",
+   "exAr": "السماء صافية.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sea",
+   "en": "sea",
+   "ar": "بحر",
+   "pos": "اسم",
+   "ex": "We swim in the sea.",
+   "exAr": "نسبح في البحر.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "wind",
+   "en": "wind",
+   "ar": "ريح",
+   "pos": "اسم",
+   "ex": "The wind is cold.",
+   "exAr": "الريح باردة.",
+   "topic": "nature",
+   "level": "pre-a1"
+  },
+  {
+   "id": "eat",
+   "en": "eat",
+   "ar": "يأكل",
+   "pos": "فعل",
+   "ex": "We eat at eight.",
+   "exAr": "نأكل في الثامنة.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "drink",
+   "en": "drink",
+   "ar": "يشرب",
+   "pos": "فعل",
+   "ex": "I drink water every day.",
+   "exAr": "أشرب الماء كل يوم.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sleep",
+   "en": "sleep",
+   "ar": "ينام",
+   "pos": "فعل",
+   "ex": "The baby sleeps at night.",
+   "exAr": "الطفل ينام في الليل.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "walk",
+   "en": "walk",
+   "ar": "يمشي",
+   "pos": "فعل",
+   "ex": "I walk to school.",
+   "exAr": "أمشي إلى المدرسة.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "read",
+   "en": "read",
+   "ar": "يقرأ",
+   "pos": "فعل",
+   "ex": "She reads a book every night.",
+   "exAr": "تقرأ كتابًا كل ليلة.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "write",
+   "en": "write",
+   "ar": "يكتب",
+   "pos": "فعل",
+   "ex": "Write your name here.",
+   "exAr": "اكتب اسمك هنا.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "speak",
+   "en": "speak",
+   "ar": "يتكلم",
+   "pos": "فعل",
+   "ex": "I speak a little English.",
+   "exAr": "أتحدث قليلًا من الإنجليزية.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "listen",
+   "en": "listen",
+   "ar": "يستمع",
+   "pos": "فعل",
+   "ex": "Listen to the teacher.",
+   "exAr": "استمع إلى المعلم.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "go",
+   "en": "go",
+   "ar": "يذهب",
+   "pos": "فعل",
+   "ex": "I go to work at seven.",
+   "exAr": "أذهب إلى العمل في السابعة.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "come",
+   "en": "come",
+   "ar": "يأتي",
+   "pos": "فعل",
+   "ex": "Come here, please.",
+   "exAr": "تعال هنا، من فضلك.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "play",
+   "en": "play",
+   "ar": "يلعب",
+   "pos": "فعل",
+   "ex": "The children play in the park.",
+   "exAr": "الأطفال يلعبون في الحديقة.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "sit",
+   "en": "sit",
+   "ar": "يجلس",
+   "pos": "فعل",
+   "ex": "Please sit down.",
+   "exAr": "من فضلك اجلس.",
+   "topic": "daily",
+   "level": "pre-a1"
+  },
+  {
+   "id": "run",
+   "en": "run",
+   "ar": "يجري",
+   "pos": "فعل",
+   "ex": "He runs every morning.",
+   "exAr": "هو يجري كل صباح.",
+   "topic": "daily",
+   "level": "pre-a1"
+  }
+ ]
+}

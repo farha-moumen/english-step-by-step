@@ -1,0 +1,246 @@
+{
+ "roadmap": [
+  {
+   "code": "Pre-A1",
+   "id": "pre-a1",
+   "title": "مرحلة الصفر",
+   "sub": "الحروف والأصوات والبداية",
+   "status": "open",
+   "note": "متاحة الآن بالكامل"
+  },
+  {
+   "code": "A1",
+   "id": "a1",
+   "title": "المبتدئ",
+   "sub": "الحياة اليومية والتعريف بالنفس",
+   "status": "next",
+   "note": "تبدأ بعد اعتماد Pre-A1"
+  },
+  {
+   "code": "A2",
+   "id": "a2",
+   "title": "ما قبل المتوسط",
+   "sub": "الماضي والمستقبل والحوارات",
+   "status": "planned",
+   "note": "في الخطة"
+  },
+  {
+   "code": "B1",
+   "id": "b1",
+   "title": "المتوسط",
+   "sub": "التعبير عن الرأي والنصوص الطويلة",
+   "status": "planned",
+   "note": "في الخطة"
+  },
+  {
+   "code": "B2",
+   "id": "b2",
+   "title": "فوق المتوسط",
+   "sub": "الطلاقة والقواعد المركّبة",
+   "status": "planned",
+   "note": "في الخطة"
+  },
+  {
+   "code": "C1",
+   "id": "c1",
+   "title": "المتقدم",
+   "sub": "اللغة الأكاديمية والمهنية",
+   "status": "planned",
+   "note": "في الخطة"
+  }
+ ],
+ "units": [
+  {
+   "id": "u1",
+   "title": "كيف تدرس على الموقع",
+   "sub": "خريطة الطريق وأدوات الدراسة",
+   "icon": "info",
+   "lessons": [
+    {
+     "id": "intro",
+     "title": "ابدأ من هنا",
+     "type": "intro"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": "الأبجدية: الحروف الـ26",
+   "sub": "شكل الحرف واسمه وصوته وكلماته",
+   "icon": "grid",
+   "lessons": [
+    {
+     "id": "letter-a",
+     "title": "حرف A",
+     "type": "letter",
+     "ref": "a"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "title": "اسم الحرف وصوته",
+   "sub": "الفرق الذي يغيّر كل شيء",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p1",
+     "title": "اسم الحرف ≠ صوته",
+     "type": "phonics",
+     "ref": "p1"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": "الحركات القصيرة",
+   "sub": "a · e · i · o · u",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p2",
+     "title": "Short vowels",
+     "type": "phonics",
+     "ref": "p2"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "title": "الحركات الطويلة",
+   "sub": "Magic e وفرق الحركات",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p3",
+     "title": "Long vowels",
+     "type": "phonics",
+     "ref": "p3"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "title": "الأصوات الساكنة",
+   "sub": "C وG وS وX وغيرها",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p4",
+     "title": "Consonants",
+     "type": "phonics",
+     "ref": "p4"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "title": "الدمج وكلمات CVC",
+   "sub": "أول كلمة تقرأها بنفسك",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p5",
+     "title": "Blending & CVC",
+     "type": "phonics",
+     "ref": "p5"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "title": "Digraphs",
+   "sub": "حرفان، صوت واحد",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p6",
+     "title": "sh ch th wh ph",
+     "type": "phonics",
+     "ref": "p6"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "title": "Diphthongs",
+   "sub": "حركتان في صوت واحد",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p7",
+     "title": "ai oi ou ow",
+     "type": "phonics",
+     "ref": "p7"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "title": "الحروف الصامتة",
+   "sub": "حروف تُكتب ولا تُنطق",
+   "icon": "book",
+   "lessons": [
+    {
+     "id": "phonics-p8",
+     "title": "Silent letters",
+     "type": "phonics",
+     "ref": "p8"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "title": "القراءة الأولى",
+   "sub": "من الكلمة إلى القصة",
+   "icon": "cards",
+   "lessons": [
+    {
+     "id": "reading",
+     "title": "اقرأ معي خطوة بخطوة",
+     "type": "reading"
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "title": "المفردات الأساسية",
+   "sub": "القاموس الموضوعي بالصوت",
+   "icon": "cards",
+   "lessons": [
+    {
+     "id": "vocab",
+     "title": "الكلمات الأساسية",
+     "type": "vocab"
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "title": "المحادثات",
+   "sub": "تعارف وتقديم النفس",
+   "icon": "mic",
+   "lessons": [
+    {
+     "id": "dialogues",
+     "title": "محادثتان بالصوت",
+     "type": "dialogues"
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "title": "الامتحان النهائي",
+   "sub": "30 سؤالًا وشرح لكل خطأ",
+   "icon": "medal",
+   "lessons": [
+    {
+     "id": "exam-pre-a1",
+     "title": "الامتحان النهائي Pre-A1",
+     "type": "exam",
+     "ref": "exam-pre-a1"
+    }
+   ]
+  }
+ ]
+}

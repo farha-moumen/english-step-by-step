@@ -1,0 +1,4700 @@
+{
+ "920060d2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.63,
+  "text": "A week has seven days."
+ },
+ "5e0e6621": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.28,
+  "text": "After school, she plays with her friend."
+ },
+ "98dbac97": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-April.ogg",
+  "file": "File:En-us-April.ogg",
+  "dur": 0.65,
+  "text": "April"
+ },
+ "5ddb609c": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-August.ogg",
+  "file": "File:En-us-August.ogg",
+  "dur": 0.77,
+  "text": "August"
+ },
+ "a11e56c2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.14,
+  "text": "Close your eyes."
+ },
+ "e1d42a33": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.23,
+  "text": "Come here, please."
+ },
+ "662dcc9e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-December.ogg",
+  "file": "File:En-us-December.ogg",
+  "dur": 0.65,
+  "text": "December"
+ },
+ "5285efa5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.68,
+  "text": "December is the last month."
+ },
+ "7e16b642": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.3,
+  "text": "Every morning she eats bread and drinks milk."
+ },
+ "fca77633": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-February.ogg",
+  "file": "File:En-us-February.ogg",
+  "dur": 0.89,
+  "text": "February"
+ },
+ "6f642ebf": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "February is short."
+ },
+ "09b679d1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.42,
+  "text": "Five books are on the table."
+ },
+ "bc09cf52": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Friday.ogg",
+  "file": "File:En-us-Friday.ogg",
+  "dur": 0.58,
+  "text": "Friday"
+ },
+ "de4e5d9d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.61,
+  "text": "Friday is my favourite day."
+ },
+ "14f36d94": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "Fruit is healthy."
+ },
+ "ef910703": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.84,
+  "text": "Goodbye!"
+ },
+ "8739cba7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.65,
+  "text": "Goodbye, see you tomorrow."
+ },
+ "c8e43f2b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "Happy new year!"
+ },
+ "3e4584ca": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "Have a nice day!"
+ },
+ "c5993e12": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.01,
+  "text": "He drinks coffee every morning."
+ },
+ "14b5e24b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.05,
+  "text": "He gets his salary on Friday."
+ },
+ "e4528686": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "He is my friend."
+ },
+ "3dbc66e7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.23,
+  "text": "He runs every morning."
+ },
+ "a4894a56": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.42,
+  "text": "He wears a hat in summer."
+ },
+ "5ccb734e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "He works eight hours."
+ },
+ "283d9960": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.66,
+  "text": "Hello! I am Sara."
+ },
+ "30f6b98f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.3,
+  "text": "Hello, how are you?"
+ },
+ "798fb41a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "Her bag is orange."
+ },
+ "7a27c955": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.46,
+  "text": "Her daughter goes to school."
+ },
+ "71509cc8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "Her hair is long."
+ },
+ "7f1a8742": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.51,
+  "text": "Her teacher is very kind."
+ },
+ "ff74e87e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "Hi, Sara!"
+ },
+ "2f751ed6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.66,
+  "text": "Hi, Sara! I am Omar. How are you?"
+ },
+ "71cbcb3e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.26,
+  "text": "I am fine too. Nice to meet you."
+ },
+ "ccc67c84": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.18,
+  "text": "I am fine, thank you. And you?"
+ },
+ "c2227bbc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.61,
+  "text": "I am from Egypt. And you?"
+ },
+ "57d31ffb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.04,
+  "text": "I am from Poland. How old are you?"
+ },
+ "84fc1461": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.06,
+  "text": "I am happy today."
+ },
+ "ef104351": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "I am sick today."
+ },
+ "d337b408": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.2,
+  "text": "I am ten years old."
+ },
+ "00709885": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.96,
+  "text": "I am thirsty."
+ },
+ "26e76a82": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.07,
+  "text": "I am very tired."
+ },
+ "bae370ca": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "I bought a ticket."
+ },
+ "ecbecb46": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.53,
+  "text": "I do my homework at night."
+ },
+ "fa1e280e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.71,
+  "text": "I drink water every day."
+ },
+ "bcc2b9a2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.43,
+  "text": "I eat bread in the morning."
+ },
+ "51b3105a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.5,
+  "text": "I go to school by bus."
+ },
+ "68af480e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "I go to work at seven."
+ },
+ "d016a3c4": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.14,
+  "text": "I got your message."
+ },
+ "5e275208": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.06,
+  "text": "I have a black cat."
+ },
+ "acbd8b57": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.49,
+  "text": "I have a pain in my back."
+ },
+ "928a78e2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.46,
+  "text": "I have no money today."
+ },
+ "be787376": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.18,
+  "text": "I have one brother."
+ },
+ "ef1cc98c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "I have one sister."
+ },
+ "a3e7b0c2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.3,
+  "text": "I have six eggs."
+ },
+ "285fa7cb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.36,
+  "text": "I have ten fingers."
+ },
+ "3e54a697": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.28,
+  "text": "I hear with my ears."
+ },
+ "1bd19083": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.3,
+  "text": "I like cheese on bread."
+ },
+ "65c49e03": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.13,
+  "text": "I lost my key."
+ },
+ "f59fbfb8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.2,
+  "text": "I love my family."
+ },
+ "bbfa0768": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.45,
+  "text": "I need a blue pen."
+ },
+ "60d713e2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.59,
+  "text": "I need clean socks."
+ },
+ "e3c6d8b0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.65,
+  "text": "I ride my bike to school."
+ },
+ "c722dd66": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.13,
+  "text": "I see a star."
+ },
+ "2a636eeb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.36,
+  "text": "I see three birds."
+ },
+ "f2ca6a6b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.42,
+  "text": "I speak a little English."
+ },
+ "30536aee": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.42,
+  "text": "I study for one hour."
+ },
+ "f196cd54": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "I walk to school."
+ },
+ "01fb6b38": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.24,
+  "text": "I want to buy this book."
+ },
+ "5ded1078": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.2,
+  "text": "I want two eggs."
+ },
+ "060cb524": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.31,
+  "text": "I will call you tomorrow."
+ },
+ "774dbfcf": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.23,
+  "text": "I will pay by card."
+ },
+ "fae02009": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "I work in a school."
+ },
+ "13899326": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "I work on Thursday."
+ },
+ "4f014f99": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "I work on my computer."
+ },
+ "03c0d7cc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.58,
+  "text": "In the evening she reads a book."
+ },
+ "ade8426c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.5,
+  "text": "It rains a lot in April."
+ },
+ "9d2cfb7d": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-January.ogg",
+  "file": "File:En-us-January.ogg",
+  "dur": 0.86,
+  "text": "January"
+ },
+ "4e943a66": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.67,
+  "text": "January is the first month."
+ },
+ "011ca01f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-July.ogg",
+  "file": "File:En-us-July.ogg",
+  "dur": 0.64,
+  "text": "July"
+ },
+ "7a679822": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.31,
+  "text": "July is very hot."
+ },
+ "e920f785": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-June.ogg",
+  "file": "File:En-us-June.ogg",
+  "dur": 0.62,
+  "text": "June"
+ },
+ "2c177964": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.16,
+  "text": "Listen to the teacher."
+ },
+ "f0f7bb8c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.8,
+  "text": "Look at the map."
+ },
+ "93a98945": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "Many people live here."
+ },
+ "c0846390": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-March.ogg",
+  "file": "File:En-us-March.ogg",
+  "dur": 0.67,
+  "text": "March"
+ },
+ "78fcd5fb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.73,
+  "text": "March comes after February."
+ },
+ "3ba7e226": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-May.ogg",
+  "file": "File:En-us-May.ogg",
+  "dur": 0.49,
+  "text": "May"
+ },
+ "08b0f2ee": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "May is a beautiful month."
+ },
+ "2cedb29f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.91,
+  "text": "Milk is white."
+ },
+ "3a56e759": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Monday.ogg",
+  "file": "File:En-us-Monday.ogg",
+  "dur": 0.53,
+  "text": "Monday"
+ },
+ "76158ba4": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "Mother is in the kitchen."
+ },
+ "e5aac626": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "My bag is heavy."
+ },
+ "3f13b9f3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.54,
+  "text": "My birthday is in November."
+ },
+ "ceb821f7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.58,
+  "text": "My brother is ten years old."
+ },
+ "e6d35223": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "My company is small."
+ },
+ "33ac9fae": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.54,
+  "text": "My dog is big and brown."
+ },
+ "413dc0ee": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.52,
+  "text": "My father has a new car."
+ },
+ "0da10eb2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "My father is angry."
+ },
+ "b9a2bf27": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.53,
+  "text": "My father works in a bank."
+ },
+ "60875507": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.06,
+  "text": "My foot is cold."
+ },
+ "9ce778b8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.78,
+  "text": "My grandfather tells stories."
+ },
+ "b6d65b99": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.99,
+  "text": "My grandmother lives with us."
+ },
+ "ef46fe0d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.98,
+  "text": "My head hurts."
+ },
+ "9cdef734": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.34,
+  "text": "My luggage is heavy."
+ },
+ "1d3bbea0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.58,
+  "text": "My mother cooks every day."
+ },
+ "ef7b13b6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "My mother likes tea."
+ },
+ "9a6dcdae": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.07,
+  "text": "My name is Adam. Where are you from?"
+ },
+ "d7134433": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.08,
+  "text": "My name is Lina. What is your name?"
+ },
+ "eb2f60d5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "My name is Omar."
+ },
+ "5fc2eebf": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "My phone is new."
+ },
+ "5ce9b5e3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "My room is very clean."
+ },
+ "d2dd7c28": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.25,
+  "text": "My shoes are black."
+ },
+ "1cd4f60b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.16,
+  "text": "My sister is six."
+ },
+ "17f3409f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "My tooth hurts."
+ },
+ "22db6961": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.14,
+  "text": "Nice to meet you too. Goodbye!"
+ },
+ "1d21c060": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "No sugar, please."
+ },
+ "fe9bf425": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "No, thank you."
+ },
+ "3ea53a3f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-November.ogg",
+  "file": "File:En-us-November.ogg",
+  "dur": 0.67,
+  "text": "November"
+ },
+ "ecf21807": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-October.ogg",
+  "file": "File:En-us-October.ogg",
+  "dur": 0.66,
+  "text": "October"
+ },
+ "28a7b524": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "October is cool."
+ },
+ "afe2fb36": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.59,
+  "text": "Open the window, please."
+ },
+ "db5985cd": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "Open your mouth, please."
+ },
+ "da49f171": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.71,
+  "text": "Our hotel is near the sea."
+ },
+ "2a1afeda": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.21,
+  "text": "Our house is small."
+ },
+ "7599adc6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.37,
+  "text": "Please close the door."
+ },
+ "5db47171": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.28,
+  "text": "Please give me water."
+ },
+ "683f96f5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.98,
+  "text": "Please sit down."
+ },
+ "b260701e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.25,
+  "text": "Sara is a student."
+ },
+ "0e68b936": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Saturday.ogg",
+  "file": "File:En-us-Saturday.ogg",
+  "dur": 0.68,
+  "text": "Saturday"
+ },
+ "1d629d84": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.37,
+  "text": "School starts in September."
+ },
+ "7c70c7e2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "See you next week."
+ },
+ "5cbf7468": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "Send me an email."
+ },
+ "c212b600": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-September.ogg",
+  "file": "File:En-us-September.ogg",
+  "dur": 0.81,
+  "text": "September"
+ },
+ "7b0f8595": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "She goes to school by bus."
+ },
+ "1d79edc3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.15,
+  "text": "She has a new dress."
+ },
+ "43b1f6a3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.15,
+  "text": "She has a new job."
+ },
+ "452199ff": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "She has a red bag."
+ },
+ "6395684c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "She is a good student."
+ },
+ "8874f0d3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "She is a kind person."
+ },
+ "87e27ead": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.85,
+  "text": "She is happy."
+ },
+ "f0a657b5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.53,
+  "text": "She lives in a small house."
+ },
+ "208aed69": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.04,
+  "text": "She looks sad."
+ },
+ "aa2b29d1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.44,
+  "text": "She reads a book every night."
+ },
+ "5c7735e5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.15,
+  "text": "Sit on this chair."
+ },
+ "f18b019f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "Sorry, I am late."
+ },
+ "9186ddfa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "Summer starts in June."
+ },
+ "d0f065f9": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Sunday.ogg",
+  "file": "File:En-us-Sunday.ogg",
+  "dur": 0.65,
+  "text": "Sunday"
+ },
+ "78ce8e86": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.34,
+  "text": "Sunday is a rest day."
+ },
+ "34ca87e0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "Take this medicine."
+ },
+ "68fa8bfc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.96,
+  "text": "Take your jacket, it is cold."
+ },
+ "08b077c7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.16,
+  "text": "Thank you for the water."
+ },
+ "adb2b0d7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.51,
+  "text": "That car is expensive."
+ },
+ "a1fbb0fd": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.37,
+  "text": "That man is a teacher."
+ },
+ "26930ee8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.72,
+  "text": "The airport is far from here."
+ },
+ "c6d2d23d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.25,
+  "text": "The baby is hungry."
+ },
+ "abd338c1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.18,
+  "text": "The baby is sleeping."
+ },
+ "06aea8d3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.43,
+  "text": "The baby sleeps at night."
+ },
+ "e2c03087": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.16,
+  "text": "The book is on the table."
+ },
+ "c2661091": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.24,
+  "text": "The boy is at school."
+ },
+ "e6107334": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.94,
+  "text": "The bus is late."
+ },
+ "2198e5c9": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.04,
+  "text": "The car is red."
+ },
+ "0f4e9815": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.28,
+  "text": "The cat is on the bed."
+ },
+ "91b6a334": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "The cat is under the bed."
+ },
+ "e7e6ee9a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.39,
+  "text": "The children drink milk."
+ },
+ "2a00e093": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.51,
+  "text": "The children play in the park."
+ },
+ "b8dc1eeb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.21,
+  "text": "The classroom is big."
+ },
+ "e47696e5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.14,
+  "text": "The doctor is here."
+ },
+ "9ed1304d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.59,
+  "text": "The dog has a small nose."
+ },
+ "d316b7dd": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "The dog is afraid."
+ },
+ "4821e64a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "The door is brown."
+ },
+ "4c6ede70": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "The exam is on Monday."
+ },
+ "8de5e091": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.78,
+  "text": "The exam is on Tuesday."
+ },
+ "37987bf6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.57,
+  "text": "The girl has a red bag."
+ },
+ "a3853fe2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "The hospital is near."
+ },
+ "5d2e7da2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.39,
+  "text": "The internet is slow."
+ },
+ "66f51830": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "The lesson starts at nine."
+ },
+ "74ab5e20": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.21,
+  "text": "The manager is busy."
+ },
+ "b505a8f2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.35,
+  "text": "The meat is very hot."
+ },
+ "0d1858ca": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.52,
+  "text": "The meeting starts at ten."
+ },
+ "1cbc02f5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.88,
+  "text": "The moon is bright."
+ },
+ "10e90701": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.64,
+  "text": "The office is closed today."
+ },
+ "a30dae83": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.43,
+  "text": "The plane is in the sky."
+ },
+ "53963e09": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "The rain is heavy."
+ },
+ "10d07842": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.11,
+  "text": "The road is long."
+ },
+ "f0388c5e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.21,
+  "text": "The screen is bright."
+ },
+ "b9160544": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.66,
+  "text": "The shop opens at nine."
+ },
+ "0fe06c21": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.07,
+  "text": "The sky is blue."
+ },
+ "d4c4579c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.2,
+  "text": "The sky is clear."
+ },
+ "a13c7c70": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.3,
+  "text": "The soup needs salt."
+ },
+ "6a9cc8d6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.4,
+  "text": "The sun is hot today."
+ },
+ "27e9e1c0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "The sun is yellow."
+ },
+ "5ad67e40": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.7,
+  "text": "The table has four chairs."
+ },
+ "032089d2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "The teacher is very kind."
+ },
+ "4a492daa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "The train is fast."
+ },
+ "03f43bfb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "The tree is green."
+ },
+ "ca462191": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.47,
+  "text": "The tree is very old."
+ },
+ "c092d81b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.6,
+  "text": "The trip was very nice."
+ },
+ "1390a43a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.0,
+  "text": "The wind is cold."
+ },
+ "e13f12ba": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.35,
+  "text": "The woman is a doctor."
+ },
+ "eaff8e10": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.04,
+  "text": "Their son is a baby."
+ },
+ "3da2f5f7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.39,
+  "text": "These trousers are long."
+ },
+ "3a58a2b6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "This apple is red."
+ },
+ "aa2a0720": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "This bag is cheap."
+ },
+ "781b0682": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.39,
+  "text": "This book is interesting."
+ },
+ "ba5299e6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.42,
+  "text": "This flower is yellow."
+ },
+ "932be125": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.28,
+  "text": "This month is cold."
+ },
+ "b6a50992": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.35,
+  "text": "This photo is beautiful."
+ },
+ "16df8afc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.14,
+  "text": "This shirt is white."
+ },
+ "99eb4fd7": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Thursday.ogg",
+  "file": "File:En-us-Thursday.ogg",
+  "dur": 0.81,
+  "text": "Thursday"
+ },
+ "90699718": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.08,
+  "text": "Today is Sunday."
+ },
+ "fe18fbb0": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Tuesday.ogg",
+  "file": "File:En-us-Tuesday.ogg",
+  "dur": 0.63,
+  "text": "Tuesday"
+ },
+ "42b63e66": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "Two boys are here."
+ },
+ "3da803f0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.51,
+  "text": "Wait one minute, please."
+ },
+ "6bb8d698": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.03,
+  "text": "Wash your face."
+ },
+ "cb373bb3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.17,
+  "text": "Wash your hands."
+ },
+ "eb1bdc97": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.92,
+  "text": "We eat at eight."
+ },
+ "7ff685b7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.34,
+  "text": "We eat rice with meat."
+ },
+ "dbfa8057": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.71,
+  "text": "We go shopping on Saturday."
+ },
+ "17f0abfa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.37,
+  "text": "We sit in the classroom."
+ },
+ "bb6234ef": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.49,
+  "text": "We study on Monday."
+ },
+ "45b7c6e8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.23,
+  "text": "We swim in the sea."
+ },
+ "df37941e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.53,
+  "text": "We took a taxi home."
+ },
+ "ab3beef7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.29,
+  "text": "We travel in August."
+ },
+ "e8239b77": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-Wednesday.ogg",
+  "file": "File:En-us-Wednesday.ogg",
+  "dur": 0.64,
+  "text": "Wednesday"
+ },
+ "3098c865": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "Wednesday is a busy day."
+ },
+ "d4d54ed8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.13,
+  "text": "What is the price?"
+ },
+ "bb1fc4f8": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.92,
+  "text": "What is your name?"
+ },
+ "1f73ce42": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.93,
+  "text": "What time is it?"
+ },
+ "e3cbda20": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.31,
+  "text": "Where is your passport?"
+ },
+ "308048d6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.09,
+  "text": "Write with a pencil."
+ },
+ "55647046": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.32,
+  "text": "Write your name here."
+ },
+ "229d9097": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.44,
+  "text": "Yes, I am a student."
+ },
+ "0db6c75d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.27,
+  "text": "Yesterday was hot."
+ },
+ "8e61a22d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.92,
+  "text": "a green tree"
+ },
+ "202baf07": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.85,
+  "text": "a hot cup"
+ },
+ "5086d7bb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.93,
+  "text": "a red cat"
+ },
+ "b5056e60": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.92,
+  "text": "a small bed"
+ },
+ "82475d92": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-afraid.ogg",
+  "file": "File:En-us-afraid.ogg",
+  "dur": 0.84,
+  "text": "afraid"
+ },
+ "96972cb0": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-airport.ogg",
+  "file": "File:En-us-airport.ogg",
+  "dur": 0.77,
+  "text": "airport"
+ },
+ "4464601a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.59,
+  "text": "aitch"
+ },
+ "b50aaefe": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-angry.ogg",
+  "file": "File:En-us-angry.ogg",
+  "dur": 0.92,
+  "text": "angry"
+ },
+ "1f29dbd6": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ant.ogg",
+  "file": "File:En-us-ant.ogg",
+  "dur": 0.71,
+  "text": "ant"
+ },
+ "10bc2abf": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-apple.ogg",
+  "file": "File:En-us-apple.ogg",
+  "dur": 0.6,
+  "text": "apple"
+ },
+ "5d251efa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "ar"
+ },
+ "386f27b5": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-arm.ogg",
+  "file": "File:En-us-arm.ogg",
+  "dur": 0.65,
+  "text": "arm"
+ },
+ "542510cf": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.43,
+  "text": "ay"
+ },
+ "45b1c069": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-baby.ogg",
+  "file": "File:En-us-baby.ogg",
+  "dur": 0.5,
+  "text": "baby"
+ },
+ "5bb421a2": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-back.ogg",
+  "file": "File:En-us-back.ogg",
+  "dur": 0.62,
+  "text": "back"
+ },
+ "63b75f31": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bag.ogg",
+  "file": "File:En-us-bag.ogg",
+  "dur": 0.67,
+  "text": "bag"
+ },
+ "348f1364": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ball.ogg",
+  "file": "File:En-us-ball.ogg",
+  "dur": 0.59,
+  "text": "ball"
+ },
+ "d9889f50": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-banana.ogg",
+  "file": "File:En-us-banana.ogg",
+  "dur": 0.59,
+  "text": "banana"
+ },
+ "70b773a8": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg",
+  "file": "File:En-us-bat.ogg",
+  "dur": 0.41,
+  "text": "bat"
+ },
+ "50ae46ec": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bed.ogg",
+  "file": "File:En-us-bed.ogg",
+  "dur": 0.66,
+  "text": "bed"
+ },
+ "51ae487f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bee.ogg",
+  "file": "File:En-us-bee.ogg",
+  "dur": 0.58,
+  "text": "bee"
+ },
+ "53cacdb9": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-big.ogg",
+  "file": "File:En-us-big.ogg",
+  "dur": 0.63,
+  "text": "big"
+ },
+ "c4602668": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bike.ogg",
+  "file": "File:En-us-bike.ogg",
+  "dur": 0.95,
+  "text": "bike"
+ },
+ "568f4ba4": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-black.ogg",
+  "file": "File:En-uk-black.ogg",
+  "dur": 1.28,
+  "text": "black"
+ },
+ "82fbf5cd": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-blue.ogg",
+  "file": "File:En-us-blue.ogg",
+  "dur": 0.58,
+  "text": "blue"
+ },
+ "dcb746fb": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-boat.ogg",
+  "file": "File:En-us-boat.ogg",
+  "dur": 0.55,
+  "text": "boat"
+ },
+ "c1948a38": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-book.ogg",
+  "file": "File:En-us-book.ogg",
+  "dur": 0.59,
+  "text": "book"
+ },
+ "70c67e32": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-box.ogg",
+  "file": "File:En-us-box.ogg",
+  "dur": 0.72,
+  "text": "box"
+ },
+ "71c67fc5": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-boy.ogg",
+  "file": "File:En-us-boy.ogg",
+  "dur": 0.5,
+  "text": "boy"
+ },
+ "c8647fe5": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bread.ogg",
+  "file": "File:En-us-bread.ogg",
+  "dur": 0.56,
+  "text": "bread"
+ },
+ "35bc1205": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-brother.ogg",
+  "file": "File:En-us-brother.ogg",
+  "dur": 0.5,
+  "text": "brother"
+ },
+ "30be372f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-brown.ogg",
+  "file": "File:En-us-brown.ogg",
+  "dur": 0.6,
+  "text": "brown"
+ },
+ "5fd56df9": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bus.ogg",
+  "file": "File:En-us-bus.ogg",
+  "dur": 1.05,
+  "text": "bus"
+ },
+ "65d5776b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-buy.ogg",
+  "file": "File:En-us-buy.ogg",
+  "dur": 0.42,
+  "text": "buy"
+ },
+ "8aea8859": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cake.ogg",
+  "file": "File:En-us-cake.ogg",
+  "dur": 0.6,
+  "text": "cake"
+ },
+ "047458e1": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-car.ogg",
+  "file": "File:En-us-car.ogg",
+  "dur": 0.63,
+  "text": "car"
+ },
+ "06745c07": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+  "file": "File:En-us-cat.ogg",
+  "dur": 0.52,
+  "text": "cat"
+ },
+ "5cb49d8a": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-chair.ogg",
+  "file": "File:En-us-chair.ogg",
+  "dur": 0.63,
+  "text": "chair"
+ },
+ "906ad500": {
+  "source": "wikimedia",
+  "licence": "CC BY 3.0 us",
+  "author": "Association Shtooka, Judith Franck",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-cheap.ogg",
+  "file": "File:En-uk-cheap.ogg",
+  "dur": 1.15,
+  "text": "cheap"
+ },
+ "a20c85a8": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cheese.ogg",
+  "file": "File:En-us-cheese.ogg",
+  "dur": 0.7,
+  "text": "cheese"
+ },
+ "0dc48142": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-city.ogg",
+  "file": "File:En-us-city.ogg",
+  "dur": 1.01,
+  "text": "city"
+ },
+ "15439498": {
+  "source": "wikimedia",
+  "licence": "CC BY 3.0 us",
+  "author": "Association Shtooka, Judith Franck",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-classroom.ogg",
+  "file": "File:En-uk-classroom.ogg",
+  "dur": 1.45,
+  "text": "classroom"
+ },
+ "8e2c7aa1": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-coffee.ogg",
+  "file": "File:En-us-coffee.ogg",
+  "dur": 0.57,
+  "text": "coffee"
+ },
+ "d24d060c": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-coin.ogg",
+  "file": "File:En-us-coin.ogg",
+  "dur": 0.68,
+  "text": "coin"
+ },
+ "fd42bc61": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-come.ogg",
+  "file": "File:En-us-come.ogg",
+  "dur": 0.52,
+  "text": "come"
+ },
+ "aa62e8bc": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-company.ogg",
+  "file": "File:En-us-company.ogg",
+  "dur": 0.72,
+  "text": "company"
+ },
+ "b1514998": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-computer.ogg",
+  "file": "File:En-us-computer.ogg",
+  "dur": 1.15,
+  "text": "computer"
+ },
+ "e5561300": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "cue"
+ },
+ "fa56340f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cup.ogg",
+  "file": "File:En-us-cup.ogg",
+  "dur": 0.72,
+  "text": "cup"
+ },
+ "f6562dc3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cut.ogg",
+  "file": "File:En-us-cut.ogg",
+  "dur": 0.62,
+  "text": "cut"
+ },
+ "6fa9dc52": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cute.ogg",
+  "file": "File:En-us-cute.ogg",
+  "dur": 0.56,
+  "text": "cute"
+ },
+ "0ba81191": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-daughter.ogg",
+  "file": "File:En-us-daughter.ogg",
+  "dur": 0.79,
+  "text": "daughter"
+ },
+ "e44f21fd": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-day.ogg",
+  "file": "File:En-us-day.ogg",
+  "dur": 0.63,
+  "text": "day"
+ },
+ "c8598345": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.43,
+  "text": "dee"
+ },
+ "d66293ab": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dig.ogg",
+  "file": "File:En-us-dig.ogg",
+  "dur": 0.95,
+  "text": "dig"
+ },
+ "a1f02512": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-doctor.ogg",
+  "file": "File:En-us-doctor.ogg",
+  "dur": 0.66,
+  "text": "doctor"
+ },
+ "e668bd09": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dog.ogg",
+  "file": "File:En-us-dog.ogg",
+  "dur": 0.63,
+  "text": "dog"
+ },
+ "30e2470e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dogs.ogg",
+  "file": "File:En-us-dogs.ogg",
+  "dur": 1.1,
+  "text": "dogs"
+ },
+ "19ed5bcc": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-doll.ogg",
+  "file": "File:En-us-doll.ogg",
+  "dur": 0.95,
+  "text": "doll"
+ },
+ "21f5b729": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-door.ogg",
+  "file": "File:En-us-door.ogg",
+  "dur": 0.58,
+  "text": "door"
+ },
+ "d3689f20": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dot.ogg",
+  "file": "File:En-us-dot.ogg",
+  "dur": 0.39,
+  "text": "dot"
+ },
+ "09fdcb53": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.66,
+  "text": "double you"
+ },
+ "68e41ef0": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dress.ogg",
+  "file": "File:En-us-dress.ogg",
+  "dur": 0.7,
+  "text": "dress"
+ },
+ "15743f91": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-drink.ogg",
+  "file": "File:En-us-drink.ogg",
+  "dur": 0.55,
+  "text": "drink"
+ },
+ "666e1bb3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ear.ogg",
+  "file": "File:En-us-ear.ogg",
+  "dur": 0.46,
+  "text": "ear"
+ },
+ "6c6e2525": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-eat.ogg",
+  "file": "File:En-us-eat.ogg",
+  "dur": 0.44,
+  "text": "eat"
+ },
+ "381a575f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.39,
+  "text": "ee"
+ },
+ "787970fc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.79,
+  "text": "eff"
+ },
+ "597d11c6": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-egg.ogg",
+  "file": "File:En-us-egg.ogg",
+  "dur": 0.56,
+  "text": "egg"
+ },
+ "d4fa8470": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "recorded by TheDaveRoss",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-eight.ogg",
+  "file": "File:En-us-eight.ogg",
+  "dur": 0.52,
+  "text": "eight"
+ },
+ "e5f12404": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-elephant.ogg",
+  "file": "File:En-us-elephant.ogg",
+  "dur": 0.96,
+  "text": "elephant"
+ },
+ "5e885298": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.5,
+  "text": "ell"
+ },
+ "401a63f7": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-em.ogg",
+  "file": "File:En-us-em.ogg",
+  "dur": 0.53,
+  "text": "em"
+ },
+ "8a8753c7": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-email.ogg",
+  "file": "File:En-us-email.ogg",
+  "dur": 1.05,
+  "text": "email"
+ },
+ "411a658a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.53,
+  "text": "en"
+ },
+ "7599bfee": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.64,
+  "text": "ess"
+ },
+ "4b1a7548": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ex.ogg",
+  "file": "File:En-us-ex.ogg",
+  "dur": 0.64,
+  "text": "ex"
+ },
+ "c5022712": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.87,
+  "text": "exam"
+ },
+ "953e947e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-expensive.ogg",
+  "file": "File:En-us-expensive.ogg",
+  "dur": 1.25,
+  "text": "expensive"
+ },
+ "8ba8ed1a": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "No machine-readable author provided. Muke assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-eye.ogg",
+  "file": "File:En-us-eye.ogg",
+  "dur": 0.88,
+  "text": "eye"
+ },
+ "116b77dc": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-face.ogg",
+  "file": "File:En-us-face.ogg",
+  "dur": 0.87,
+  "text": "face"
+ },
+ "521d0429": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-family.ogg",
+  "file": "File:En-us-family.ogg",
+  "dur": 0.6,
+  "text": "family"
+ },
+ "b0fee263": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-father.ogg",
+  "file": "File:En-us-father.ogg",
+  "dur": 0.68,
+  "text": "father"
+ },
+ "afad8963": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fish.ogg",
+  "file": "File:En-us-fish.ogg",
+  "dur": 0.73,
+  "text": "fish"
+ },
+ "aeb44395": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-five.ogg",
+  "file": "File:En-us-five.ogg",
+  "dur": 0.63,
+  "text": "five"
+ },
+ "d1df8006": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-flower.ogg",
+  "file": "File:En-us-flower.ogg",
+  "dur": 0.64,
+  "text": "flower"
+ },
+ "3d5073c9": {
+  "source": "wikimedia",
+  "licence": "CC BY 3.0 us",
+  "author": "Association Shtooka, Judith Franck",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-food.ogg",
+  "file": "File:En-uk-food.ogg",
+  "dur": 1.2,
+  "text": "food"
+ },
+ "2d505a99": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-foot.ogg",
+  "file": "File:En-us-foot.ogg",
+  "dur": 0.66,
+  "text": "foot"
+ },
+ "3e58c421": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fork.ogg",
+  "file": "File:En-us-fork.ogg",
+  "dur": 0.65,
+  "text": "fork"
+ },
+ "2f69f5a5": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-four.ogg",
+  "file": "File:En-us-four.ogg",
+  "dur": 0.49,
+  "text": "four"
+ },
+ "b6f3934e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fox.ogg",
+  "file": "File:En-us-fox.ogg",
+  "dur": 1.0,
+  "text": "fox"
+ },
+ "cba09f8d": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-friend.ogg",
+  "file": "File:En-us-friend.ogg",
+  "dur": 0.72,
+  "text": "friend"
+ },
+ "a8db785e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fun.ogg",
+  "file": "File:En-us-fun.ogg",
+  "dur": 0.71,
+  "text": "fun"
+ },
+ "4249d707": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-game.ogg",
+  "file": "File:En-us-game.ogg",
+  "dur": 0.66,
+  "text": "game"
+ },
+ "1660eb12": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-gate.ogg",
+  "file": "File:En-us-gate.ogg",
+  "dur": 0.68,
+  "text": "gate"
+ },
+ "630cbef4": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.62,
+  "text": "gee"
+ },
+ "f907064e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-giant.ogg",
+  "file": "File:En-us-giant.ogg",
+  "dur": 1.0,
+  "text": "giant"
+ },
+ "a25535a3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-girl.ogg",
+  "file": "File:En-us-girl.ogg",
+  "dur": 0.53,
+  "text": "girl"
+ },
+ "4220774b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-go.ogg",
+  "file": "File:En-us-go.ogg",
+  "dur": 0.62,
+  "text": "go"
+ },
+ "0e6f5bde": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-goat.ogg",
+  "file": "File:En-us-goat.ogg",
+  "dur": 0.5,
+  "text": "goat"
+ },
+ "46d72f50": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-goodbye.ogg",
+  "file": "File:En-us-goodbye.ogg",
+  "dur": 1.1,
+  "text": "goodbye"
+ },
+ "77688e8b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-grandfather.ogg",
+  "file": "File:En-us-grandfather.ogg",
+  "dur": 1.2,
+  "text": "grandfather"
+ },
+ "a6ad93e2": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-grandmother.ogg",
+  "file": "File:En-us-grandmother.ogg",
+  "dur": 1.15,
+  "text": "grandmother"
+ },
+ "011decbc": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-green.ogg",
+  "file": "File:En-us-green.ogg",
+  "dur": 0.72,
+  "text": "green"
+ },
+ "d4b676b9": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hair.ogg",
+  "file": "File:En-us-hair.ogg",
+  "dur": 0.58,
+  "text": "hair"
+ },
+ "c4ba2f20": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hand.ogg",
+  "file": "File:En-us-hand.ogg",
+  "dur": 1.42,
+  "text": "hand"
+ },
+ "99863551": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-happy.ogg",
+  "file": "File:En-us-happy.ogg",
+  "dur": 0.67,
+  "text": "happy"
+ },
+ "f2bf17c2": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg",
+  "file": "File:En-us-hat.ogg",
+  "dur": 0.67,
+  "text": "hat"
+ },
+ "32694bc3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-head.ogg",
+  "file": "File:En-us-head.ogg",
+  "dur": 0.59,
+  "text": "head"
+ },
+ "57be9a42": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-healthy.ogg",
+  "file": "File:En-us-healthy.ogg",
+  "dur": 0.67,
+  "text": "healthy"
+ },
+ "4f9f2cab": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+  "file": "File:En-us-hello.ogg",
+  "dur": 0.49,
+  "text": "hello"
+ },
+ "683af69a": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hi.ogg",
+  "file": "File:En-us-hi.ogg",
+  "dur": 0.57,
+  "text": "hi"
+ },
+ "d2c8c28e": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-home.ogg",
+  "file": "File:En-us-home.ogg",
+  "dur": 0.78,
+  "text": "home"
+ },
+ "6d3a0633": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.66,
+  "text": "homework"
+ },
+ "4f9cd7b3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hospital.ogg",
+  "file": "File:En-us-hospital.ogg",
+  "dur": 0.87,
+  "text": "hospital"
+ },
+ "fec3a7d4": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg",
+  "file": "File:En-us-hot.ogg",
+  "dur": 0.68,
+  "text": "hot"
+ },
+ "7d8c66dd": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hotel.ogg",
+  "file": "File:En-us-hotel.ogg",
+  "dur": 0.71,
+  "text": "hotel"
+ },
+ "b6032c0f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hour.ogg",
+  "file": "File:En-us-hour.ogg",
+  "dur": 0.6,
+  "text": "hour"
+ },
+ "0cfb455b": {
+  "source": "wikimedia",
+  "licence": "CC BY 3.0 us",
+  "author": "Association Shtooka, Judith Franck",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-house.ogg",
+  "file": "File:En-uk-house.ogg",
+  "dur": 1.35,
+  "text": "house"
+ },
+ "10f5d87c": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hungry.ogg",
+  "file": "File:En-us-hungry.ogg",
+  "dur": 0.95,
+  "text": "hungry"
+ },
+ "72e0f880": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ice.ogg",
+  "file": "File:En-us-ice.ogg",
+  "dur": 0.72,
+  "text": "ice"
+ },
+ "a0e98faf": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ink.ogg",
+  "file": "File:En-us-ink.ogg",
+  "dur": 0.65,
+  "text": "ink"
+ },
+ "ccce80a1": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-insect.ogg",
+  "file": "File:En-us-insect.ogg",
+  "dur": 1.1,
+  "text": "insect"
+ },
+ "a2707f3c": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Gbeebani",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-internet.ogg",
+  "file": "File:En-us-internet.ogg",
+  "dur": 1.01,
+  "text": "internet"
+ },
+ "4e388f15": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-is.ogg",
+  "file": "File:En-us-is.ogg",
+  "dur": 0.6,
+  "text": "is"
+ },
+ "100e165b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-jacket.ogg",
+  "file": "File:En-us-jacket.ogg",
+  "dur": 1.0,
+  "text": "jacket"
+ },
+ "e0edcc7b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-jam.ogg",
+  "file": "File:En-us-jam.ogg",
+  "dur": 0.9,
+  "text": "jam"
+ },
+ "d4edb997": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.55,
+  "text": "jay"
+ },
+ "ddd42fdc": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-job.ogg",
+  "file": "File:En-us-job.ogg",
+  "dur": 0.59,
+  "text": "job"
+ },
+ "ebb76fff": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "No machine-readable author provided. Dominic assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-juice.ogg",
+  "file": "File:En-us-juice.ogg",
+  "dur": 1.6,
+  "text": "juice"
+ },
+ "600b2e78": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-kay.ogg",
+  "file": "File:En-us-kay.ogg",
+  "dur": 0.57,
+  "text": "kay"
+ },
+ "6815c86c": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-key.ogg",
+  "file": "File:En-us-key.ogg",
+  "dur": 0.55,
+  "text": "key"
+ },
+ "da13e3d6": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-king.ogg",
+  "file": "File:En-us-king.ogg",
+  "dur": 0.81,
+  "text": "king"
+ },
+ "6cf7bb37": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-kit.ogg",
+  "file": "File:En-us-kit.ogg",
+  "dur": 0.5,
+  "text": "kit"
+ },
+ "33e6572f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "EncycloPetey",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-kitchen.ogg",
+  "file": "File:En-us-kitchen.ogg",
+  "dur": 0.92,
+  "text": "kitchen"
+ },
+ "dbfbe216": {
+  "source": "wikimedia",
+  "licence": "CC0",
+  "author": "Mx. Granger",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-kite.ogg",
+  "file": "File:En-us-kite.ogg",
+  "dur": 1.17,
+  "text": "kite"
+ },
+ "7183f6da": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-knife.ogg",
+  "file": "File:En-us-knife.ogg",
+  "dur": 0.52,
+  "text": "knife"
+ },
+ "464bc5aa": {
+  "source": "wikimedia",
+  "licence": "Public domain",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-know.ogg",
+  "file": "File:En-us-know.ogg",
+  "dur": 0.45,
+  "text": "know"
+ },
+ "5df0d931": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-lamb.ogg",
+  "file": "File:En-us-lamb.ogg",
+  "dur": 0.64,
+  "text": "lamb"
+ },
+ "6bf0ef3b": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-lamp.ogg",
+  "file": "File:En-us-lamp.ogg",
+  "dur": 1.0,
+  "text": "lamp"
+ },
+ "3f6ae937": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-leg.ogg",
+  "file": "File:En-us-leg.ogg",
+  "dur": 0.59,
+  "text": "leg"
+ },
+ "1c90ef81": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-lesson.ogg",
+  "file": "File:En-us-lesson.ogg",
+  "dur": 1.05,
+  "text": "lesson"
+ },
+ "f2dead7f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-lion.ogg",
+  "file": "File:En-us-lion.ogg",
+  "dur": 0.78,
+  "text": "lion"
+ },
+ "3b3b76a6": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-listen.ogg",
+  "file": "File:En-us-listen.ogg",
+  "dur": 0.7,
+  "text": "listen"
+ },
+ "d52792d1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "love"
+ },
+ "2451943b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "luggage"
+ },
+ "f3a30f2d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.6,
+  "text": "mad"
+ },
+ "d1b10e58": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.63,
+  "text": "made"
+ },
+ "e9a2ff6f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.66,
+  "text": "man"
+ },
+ "3b1787cc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.71,
+  "text": "manager"
+ },
+ "dfa2efb1": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-map.ogg",
+  "file": "File:En-us-map.ogg",
+  "dur": 0.53,
+  "text": "map"
+ },
+ "e3a2f5fd": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-mat.ogg",
+  "file": "File:En-us-mat.ogg",
+  "dur": 0.75,
+  "text": "mat"
+ },
+ "88de06b2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.43,
+  "text": "meat"
+ },
+ "a1e5de1d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.73,
+  "text": "medicine"
+ },
+ "0d8b883a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.68,
+  "text": "meeting"
+ },
+ "24f208e4": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "message"
+ },
+ "888e7aa2": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-milk.ogg",
+  "file": "File:En-us-milk.ogg",
+  "dur": 1.39,
+  "text": "milk"
+ },
+ "38e70f69": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.48,
+  "text": "minute"
+ },
+ "e150c94f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-money.ogg",
+  "file": "File:En-us-money.ogg",
+  "dur": 0.48,
+  "text": "money"
+ },
+ "d67a0605": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "month"
+ },
+ "f184ae40": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-moon.ogg",
+  "file": "File:En-us-moon.ogg",
+  "dur": 0.58,
+  "text": "moon"
+ },
+ "23e3d71a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.59,
+  "text": "mother"
+ },
+ "742581dc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.66,
+  "text": "mouth"
+ },
+ "74699d9f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.02,
+  "text": "my big dog"
+ },
+ "86551afe": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.98,
+  "text": "my red bag"
+ },
+ "8d39bde6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "name"
+ },
+ "25999158": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-net.ogg",
+  "file": "File:En-us-net.ogg",
+  "dur": 0.6,
+  "text": "net"
+ },
+ "e6de9f61": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.49,
+  "text": "night"
+ },
+ "16266f55": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.75,
+  "text": "nine"
+ },
+ "62366ffa": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-no.ogg",
+  "file": "File:En-us-no.ogg",
+  "dur": 0.65,
+  "text": "no"
+ },
+ "918d404a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.59,
+  "text": "nose"
+ },
+ "29b19c8a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.55,
+  "text": "not"
+ },
+ "919a0c3d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.52,
+  "text": "note"
+ },
+ "28b19af7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "now"
+ },
+ "aa8eba31": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "office"
+ },
+ "67343942": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "oh"
+ },
+ "ba2719ef": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.6,
+  "text": "one"
+ },
+ "45b473eb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.68,
+  "text": "orange"
+ },
+ "a715b2e5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.5,
+  "text": "owl"
+ },
+ "57342012": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.56,
+  "text": "ox"
+ },
+ "88446d95": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.65,
+  "text": "pain"
+ },
+ "604808e3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.77,
+  "text": "passport"
+ },
+ "5e560689": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.53,
+  "text": "pay"
+ },
+ "7a4ba541": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.45,
+  "text": "pee"
+ },
+ "6f4b93f0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.48,
+  "text": "pen"
+ },
+ "78627a04": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.74,
+  "text": "pencil"
+ },
+ "963335ee": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.6,
+  "text": "people"
+ },
+ "d397b280": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "person"
+ },
+ "773611af": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "phone"
+ },
+ "812716e3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.63,
+  "text": "photo"
+ },
+ "6840fb8f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-pig.ogg",
+  "file": "File:En-us-pig.ogg",
+  "dur": 0.56,
+  "text": "pig"
+ },
+ "cccb0055": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.51,
+  "text": "plane"
+ },
+ "c9011403": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "plate"
+ },
+ "c2cbd863": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.6,
+  "text": "play"
+ },
+ "4dd58d63": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.53,
+  "text": "please"
+ },
+ "5533661c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.56,
+  "text": "pot"
+ },
+ "0b44452a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.66,
+  "text": "price"
+ },
+ "0fb740c9": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-queen.ogg",
+  "file": "File:En-us-queen.ogg",
+  "dur": 0.64,
+  "text": "queen"
+ },
+ "06d5a845": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.75,
+  "text": "question"
+ },
+ "f739c3bc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.43,
+  "text": "quick"
+ },
+ "cb619ce5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "rabbit"
+ },
+ "89a3b5d3": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-rain.ogg",
+  "file": "File:En-us-rain.ogg",
+  "dur": 0.67,
+  "text": "rain"
+ },
+ "cedfa3c5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.56,
+  "text": "read"
+ },
+ "40f480dc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "red"
+ },
+ "0552c2b0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.81,
+  "text": "rice"
+ },
+ "3d1fcc9b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "road"
+ },
+ "37fd327a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.74,
+  "text": "room"
+ },
+ "2acd4eca": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.62,
+  "text": "run"
+ },
+ "e61cac07": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "sad"
+ },
+ "5e3d7343": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.92,
+  "text": "salary"
+ },
+ "c20e7781": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.51,
+  "text": "salt"
+ },
+ "9f519cc9": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "school"
+ },
+ "55c54c11": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "screen"
+ },
+ "b926f28c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "sea"
+ },
+ "b526ec40": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "see"
+ },
+ "3583acfe": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "seven"
+ },
+ "ac56f17f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg",
+  "file": "File:En-us-ship.ogg",
+  "dur": 0.6,
+  "text": "ship"
+ },
+ "43e36503": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "shirt"
+ },
+ "b3068a53": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.55,
+  "text": "shoes"
+ },
+ "a847e0a9": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.55,
+  "text": "shop"
+ },
+ "31b23887": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.45,
+  "text": "sick"
+ },
+ "15d2601e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "sing"
+ },
+ "fe691321": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.48,
+  "text": "sister"
+ },
+ "c630015f": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg",
+  "file": "File:En-us-sit.ogg",
+  "dur": 0.64,
+  "text": "sit"
+ },
+ "ca3007ab": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.48,
+  "text": "six"
+ },
+ "1db7d513": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.81,
+  "text": "six eggs"
+ },
+ "cd2b8f36": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-sky.ogg",
+  "file": "File:En-us-sky.ogg",
+  "dur": 0.8,
+  "text": "sky"
+ },
+ "89eabb08": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-sleep.ogg",
+  "file": "File:En-us-sleep.ogg",
+  "dur": 0.77,
+  "text": "sleep"
+ },
+ "0d523ad5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.45,
+  "text": "sock"
+ },
+ "9e725352": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.63,
+  "text": "socks"
+ },
+ "e0363a7b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.49,
+  "text": "son"
+ },
+ "44f1708a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.51,
+  "text": "sorry"
+ },
+ "a2780a89": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.31,
+  "text": "speak"
+ },
+ "d13b2f71": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.52,
+  "text": "star"
+ },
+ "00313120": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "student"
+ },
+ "71430585": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "sugar"
+ },
+ "e04e3f61": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.53,
+  "text": "sun"
+ },
+ "4a9c9bdf": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "table"
+ },
+ "0e5e77a9": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.64,
+  "text": "taxi"
+ },
+ "b401e629": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-tea.ogg",
+  "file": "File:En-us-tea.ogg",
+  "dur": 0.85,
+  "text": "tea"
+ },
+ "03274595": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "teacher"
+ },
+ "b801ec75": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.38,
+  "text": "tee"
+ },
+ "bd01f454": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.56,
+  "text": "ten"
+ },
+ "3c694558": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.68,
+  "text": "thank you"
+ },
+ "dbbb9591": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.95,
+  "text": "the sun is hot"
+ },
+ "652f2c70": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.68,
+  "text": "thirsty"
+ },
+ "da2bd281": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.52,
+  "text": "this"
+ },
+ "888603c3": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.44,
+  "text": "three"
+ },
+ "6517b3e5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.45,
+  "text": "ticket"
+ },
+ "5d3c9be4": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.64,
+  "text": "time"
+ },
+ "720c3fd5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.45,
+  "text": "tired"
+ },
+ "420372be": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "today"
+ },
+ "ac3c2a26": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.62,
+  "text": "tomorrow"
+ },
+ "0a0a25b5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.51,
+  "text": "tooth"
+ },
+ "78556c69": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.65,
+  "text": "train"
+ },
+ "6d8b34d5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.46,
+  "text": "tree"
+ },
+ "709433ea": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.43,
+  "text": "trip"
+ },
+ "25ec829c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.75,
+  "text": "trousers"
+ },
+ "be248829": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.39,
+  "text": "two"
+ },
+ "f590e1e5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.74,
+  "text": "umbrella"
+ },
+ "60e2ae30": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.52,
+  "text": "uncle"
+ },
+ "43430b20": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-up.ogg",
+  "file": "File:En-us-up.ogg",
+  "dur": 0.36,
+  "text": "up"
+ },
+ "9625faa2": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-van.ogg",
+  "file": "File:En-us-van.ogg",
+  "dur": 1.0,
+  "text": "van"
+ },
+ "40ae1cdc": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.59,
+  "text": "vase"
+ },
+ "6d304773": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.41,
+  "text": "vee"
+ },
+ "917807f0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.58,
+  "text": "violin"
+ },
+ "a0262210": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.41,
+  "text": "walk"
+ },
+ "5fb7b228": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.59,
+  "text": "watch"
+ },
+ "49c69a10": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.63,
+  "text": "water"
+ },
+ "d5c6965d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.53,
+  "text": "week"
+ },
+ "de020766": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.52,
+  "text": "white"
+ },
+ "18f40e39": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.51,
+  "text": "why"
+ },
+ "1414f107": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.62,
+  "text": "wind"
+ },
+ "a172b7dd": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.7,
+  "text": "window"
+ },
+ "e96898d5": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.65,
+  "text": "woman"
+ },
+ "5b98d260": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.42,
+  "text": "work"
+ },
+ "be269f5c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.5,
+  "text": "write"
+ },
+ "e7252e76": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.72,
+  "text": "wrong"
+ },
+ "ae7f4d1c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.55,
+  "text": "year"
+ },
+ "05bf6449": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-yellow.ogg",
+  "file": "File:En-us-yellow.ogg",
+  "dur": 0.55,
+  "text": "yellow"
+ },
+ "4e9f3590": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "Dvortygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-yes.ogg",
+  "file": "File:En-us-yes.ogg",
+  "dur": 0.84,
+  "text": "yes"
+ },
+ "63fe3327": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.81,
+  "text": "yesterday"
+ },
+ "8cd37893": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "yogurt"
+ },
+ "50b8d09c": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.56,
+  "text": "you"
+ },
+ "7499948f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.79,
+  "text": "zebra"
+ },
+ "b88b8287": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.57,
+  "text": "zee"
+ },
+ "8b6fe763": {
+  "source": "wikimedia",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-zero.ogg",
+  "file": "File:En-us-zero.ogg",
+  "dur": 0.79,
+  "text": "zero"
+ },
+ "927c3c2b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.79,
+  "text": "zoo"
+ }
+}
