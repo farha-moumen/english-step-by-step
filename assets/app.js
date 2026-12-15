@@ -11,7 +11,8 @@
     vocab: './assets/data/vocab.json',
     reading: './assets/data/reading.json',
     dialogues: './assets/data/dialogues.json',
-    exams: './assets/data/exams.json'
+    exams: './assets/data/exams.json',
+    talk: './assets/data/talk.json'
   };
 
   const NAV = [
@@ -67,7 +68,7 @@
     $('#tabbar').innerHTML = TABS.map(([h, t, ic]) => '<a href="' + h + '">' + icon(ic) + '<span>' + esc(t) + '</span></a>').join('');
     $('#footLinks').innerHTML = NAV.map(([h, t]) => '<li><a href="' + h + '">' + esc(t) + '</a></li>').join('') +
       '<li><a href="#/plan">خطتي التعليمية</a></li><li><a href="#/favorites">المفضلة</a></li>' +
-      '<li><a href="#/listening">الاستماع</a></li><li><a href="#/writing">الكتابة</a></li><li><a href="#/shadowing">الترديد</a></li>';
+      '<li><a href="#/listening">الاستماع</a></li><li><a href="#/writing">الكتابة</a></li><li><a href="#/shadowing">الترديد</a></li><li><a href="#/talk">تدريب المحادثة</a></li>';
     $('#year').textContent = new Date().getFullYear();
     const tgl = $('#navToggle');
     tgl.addEventListener('click', () => {
@@ -103,6 +104,8 @@
     [/^\/listening$/, 'listening', 0],
     [/^\/writing$/, 'writing', 0],
     [/^\/shadowing$/, 'shadowing', 0],
+    [/^\/talk$/, 'talk', 0],
+    [/^\/talk\/([a-z0-9-]+)$/, 'talkScenario', 1],
     [/^\/dialogues$/, 'dialogues', 0],
     [/^\/dialogue\/([a-z0-9-]+)$/, 'dialogue', 1],
     [/^\/tests$/, 'tests', 0],
@@ -151,7 +154,7 @@
     const map = { home: 'تعلّم الإنجليزية خطوة بخطوة', start: 'ابدأ من الصفر', intro: 'كيف تدرس على الموقع', levels: 'المستويات', lessons: 'الدروس',
       letters: 'الحروف والأصوات', letter: 'حرف', phonics: 'دروس الأصوات', phonicsLesson: 'درس صوت',
       dictionary: 'القاموس', reading: 'القراءة', readingStep: 'قراءة', listening: 'الاستماع', writing: 'الكتابة',
-      dialogues: 'المحادثات', dialogue: 'محادثة', shadowing: 'الترديد', tests: 'الاختبارات', test: 'اختبار', plan: 'خطتي',
+      dialogues: 'المحادثات', dialogue: 'محادثة', shadowing: 'الترديد', talk: 'تدريب المحادثة', talkScenario: 'محادثة', tests: 'الاختبارات', test: 'اختبار', plan: 'خطتي',
       progress: 'إنجازاتي', favorites: 'المفضلة', about: 'عن الموقع' };
     return map[m.name] || 'ENGLISH STEP BY STEP';
   }

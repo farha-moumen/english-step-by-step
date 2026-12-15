@@ -13,6 +13,7 @@ vocab = load('vocab.json')['words']
 reading = load('reading.json')['steps']
 dialogues = load('dialogues.json')['items']
 exams = load('exams.json')['exams']
+talk = load('talk.json')
 
 texts = set()
 for L in alphabet:
@@ -35,6 +36,12 @@ for s in reading:
 for d in dialogues:
     for ln in d['lines']:
         texts.add(ln['en'])
+for sc in talk['scenarios']:
+    for st in sc['steps']:
+        texts.add(st['en'])
+        for o in st['opts']:
+            if o['ok']:
+                texts.add(o['en'])
 for e in exams:
     for q in e['questions']:
         if q.get('audio'):

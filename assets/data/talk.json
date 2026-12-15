@@ -1,0 +1,212 @@
+{
+ "intro": "تدريب محادثة موجّه: تسمعين الطرف الآخر، ثم تختارين ردك أو تكتبينه، ويصحّح لك ويشرح الخطأ. ثم تسمعين ردك الصحيح وتكرّرينه بصوتك.",
+ "scenarios": [
+  {
+   "id": "t1",
+   "title": "أول لقاء",
+   "titleEn": "First meeting",
+   "intro": "تعارف بسيط: الاسم، الحال، من أين، والعمر. هذه أول محادثة يحتاجها أي مبتدئ.",
+   "weak": { "label": "التعريف بالنفس", "href": "#/dialogue/d2" },
+   "steps": [
+    { "en": "Hello! I am Sara. What is your name?", "ar": "مرحبًا! أنا سارة. ما اسمك؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": true, "why": "السؤال عن الاسم، فالجواب يبدأ بـ My name is." },
+        { "en": "I am fine, thank you.", "ar": "أنا بخير، شكرًا.", "ok": false, "why": "هذا رد على «كيف حالك؟» وليس على سؤال الاسم." },
+        { "en": "Nice to meet you.", "ar": "سعيدة بلقائك.", "ok": false, "why": "جملة مجاملة، لكنها لا تجيب عن سؤال الاسم." }
+      ],
+      "hint": "السؤال عن الاسم، فابدئي بـ My name is…",
+      "type": ["My name is Lina.", "I am Lina."] },
+    { "en": "Nice to meet you, Lina. How are you?", "ar": "سعيدة بلقائك يا لينا. كيف حالك؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "I am fine, thank you. And you?", "ar": "أنا بخير، شكرًا. وأنت؟", "ok": true, "why": "هذا هو الرد المعتاد على How are you، ويُستحسن أن تسألي بالمثل." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "قلتِ اسمك بالفعل؛ السؤال الآن عن الحال." },
+        { "en": "I am from Egypt.", "ar": "أنا من مصر.", "ok": false, "why": "هذا جواب عن «من أين أنت؟» وليس عن الحال." }
+      ],
+      "hint": "السؤال How are you؟ معناه «كيف حالك؟» والجواب I am fine.",
+      "type": ["I am fine, thank you.", "I am fine, thank you. And you?", "I am fine."] },
+    { "en": "Where are you from?", "ar": "من أين أنت؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "I am from Egypt.", "ar": "أنا من مصر.", "ok": true, "why": "Where are you from? يُجاب عنها بـ I am from + البلد." },
+        { "en": "I am ten years old.", "ar": "عمري عشر سنوات.", "ok": false, "why": "هذا جواب عن العمر، والسؤال عن البلد." },
+        { "en": "Yes, please.", "ar": "نعم، من فضلك.", "ok": false, "why": "لا معنى لها هنا؛ السؤال ليس بـ«هل»." }
+      ],
+      "hint": "Where are you from؟ = من أين أنت؟ الجواب: I am from…",
+      "type": ["I am from Egypt.", "I'm from Egypt."] },
+    { "en": "How old are you?", "ar": "كم عمرك؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "I am ten years old.", "ar": "عمري عشر سنوات.", "ok": true, "why": "How old are you? يُجاب عنها بـ I am + العمر + years old." },
+        { "en": "I am from Poland.", "ar": "أنا من بولندا.", "ok": false, "why": "هذا جواب عن البلد، والسؤال عن العمر." },
+        { "en": "Thank you.", "ar": "شكرًا لك.", "ok": false, "why": "الشكر لا يجيب عن سؤال العمر." }
+      ],
+      "hint": "How old are you؟ = كم عمرك؟ الجواب: I am … years old.",
+      "type": ["I am ten years old.", "I'm ten years old.", "Ten."] },
+    { "en": "Goodbye! See you tomorrow.", "ar": "إلى اللقاء! أراك غدًا.",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Goodbye! See you tomorrow.", "ar": "إلى اللقاء! أراك غدًا.", "ok": true, "why": "عند الوداع نرد بجملة وداع مثلها." },
+        { "en": "Hello! How are you?", "ar": "مرحبًا! كيف حالك؟", "ok": false, "why": "هذه تحية بداية، وليس ردًّا على وداع." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "لا علاقة لها بالوداع." }
+      ],
+      "hint": "في الوداع نرد بـ Goodbye أو See you.",
+      "type": ["Goodbye! See you tomorrow.", "Goodbye.", "See you tomorrow."] }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "في المطعم",
+   "titleEn": "At the restaurant",
+   "intro": "طلب طعام وشراب، ثم الحساب. جمل قصيرة تُستخدم كل يوم.",
+   "weak": { "label": "الطعام والطلب", "href": "#/test/topic-food" },
+   "steps": [
+    { "en": "Good evening. A table for one?", "ar": "مساء الخير. طاولة لشخص واحد؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Yes, please. A table for one.", "ar": "نعم، من فضلك. طاولة لشخص واحد.", "ok": true, "why": "السؤال بـ«هل»، فالجواب يبدأ بـ Yes, please." },
+        { "en": "I am fine, thank you.", "ar": "أنا بخير، شكرًا.", "ok": false, "why": "لم يُسأل عن حالك." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "لا أحد سأل عن اسمك." }
+      ],
+      "hint": "السؤال يبدأ بـ A table… أي «طاولة»، فالجواب Yes, please.",
+      "type": ["Yes, please.", "Yes, please. A table for one."] },
+    { "en": "What would you like to drink?", "ar": "ماذا تحبين أن تشربي؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Water, please.", "ar": "ماء، من فضلك.", "ok": true, "why": "What would you like to drink? يُجاب عنها باسم المشروب." },
+        { "en": "Yes, I am.", "ar": "نعم، أنا كذلك.", "ok": false, "why": "السؤال ليس بـ«هل»؛ المطلوب اسم مشروب." },
+        { "en": "I am from Egypt.", "ar": "أنا من مصر.", "ok": false, "why": "لا علاقة له بالمشروب." }
+      ],
+      "hint": "drink = يشرب. الجواب: اسم المشروب + please.",
+      "type": ["Water, please.", "Tea, please.", "Coffee, please.", "Water."] },
+    { "en": "Would you like rice or bread?", "ar": "تحبين أرزًّا أم خبزًا؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Rice, please.", "ar": "أرزًّا، من فضلك.", "ok": true, "why": "السؤال يخيّرك بين شيئين، فالجواب اختيار واحد منهما." },
+        { "en": "Thank you, goodbye.", "ar": "شكرًا، إلى اللقاء.", "ok": false, "why": "لم تنتهِ الوجبة بعد؛ المطلوب اختيار." },
+        { "en": "I am ten.", "ar": "عمري عشر سنوات.", "ok": false, "why": "لا علاقة له بالطعام." }
+      ],
+      "hint": "rice = أرز، bread = خبز. اختاري واحدًا + please.",
+      "type": ["Rice, please.", "Bread, please.", "Rice.", "Bread."] },
+    { "en": "Here is your food. Enjoy your meal!", "ar": "هذا طعامك. بالهناء والشفاء!",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Thank you very much.", "ar": "شكرًا جزيلًا.", "ok": true, "why": "عند تقديم الطعام نشكر." },
+        { "en": "How old are you?", "ar": "كم عمرك؟", "ok": false, "why": "سؤال غير مناسب في هذا الموقف." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "لا معنى له هنا." }
+      ],
+      "hint": "عندما يقدّم لك أحد طعامًا، اشكريه.",
+      "type": ["Thank you very much.", "Thank you."] },
+    { "en": "Here is your bill.", "ar": "هذه فاتورتك.",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Can I pay by card?", "ar": "هل أستطيع الدفع بالبطاقة؟", "ok": true, "why": "وقت الحساب، وهذا سؤال طبيعي عن طريقة الدفع." },
+        { "en": "I am hungry.", "ar": "أنا جائعة.", "ok": false, "why": "قولها بعد الطعام غريب؛ والوقت الآن للدفع." },
+        { "en": "Nice to meet you.", "ar": "سعيدة بلقائك.", "ok": false, "why": "لا تُقال عند الحساب." }
+      ],
+      "hint": "bill = الفاتورة، pay = يدفع، card = بطاقة.",
+      "type": ["Can I pay by card?", "Can I pay, please?"] }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "في المتجر",
+   "titleEn": "At the shop",
+   "intro": "شراء ملابس: السؤال عن المقاس والسعر، ثم الدفع.",
+   "weak": { "label": "التسوق والأسعار", "href": "#/test/topic-shopping" },
+   "steps": [
+    { "en": "Hello! Can I help you?", "ar": "مرحبًا! هل أساعدك؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Yes, I am looking for a shirt.", "ar": "نعم، أبحث عن قميص.", "ok": true, "why": "I am looking for = أبحث عن. هذا رد طبيعي في المتجر." },
+        { "en": "I am fine.", "ar": "أنا بخير.", "ok": false, "why": "لم يُسأل عن حالك." },
+        { "en": "Goodbye.", "ar": "إلى اللقاء.", "ok": false, "why": "أنتِ في بداية الحديث لا نهايته." }
+      ],
+      "hint": "في المتجر: I am looking for… أي «أبحث عن…».",
+      "type": ["Yes, I am looking for a shirt.", "I am looking for a shirt."] },
+    { "en": "What size do you need?", "ar": "أي مقاس تحتاجين؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Medium, please.", "ar": "مقاس وسط، من فضلك.", "ok": true, "why": "size = المقاس، والجواب اسم المقاس." },
+        { "en": "It is ten o'clock.", "ar": "الساعة العاشرة.", "ok": false, "why": "هذا جواب عن الوقت لا عن المقاس." },
+        { "en": "I am from Egypt.", "ar": "أنا من مصر.", "ok": false, "why": "لا علاقة له بالمقاس." }
+      ],
+      "hint": "size = مقاس. المقاسات: small, medium, large.",
+      "type": ["Medium, please.", "Small, please.", "Large, please."] },
+    { "en": "This one is twenty pounds. Do you like it?", "ar": "هذا بعشرين جنيهًا. هل يعجبك؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Do you have a cheaper one?", "ar": "هل عندك واحد أرخص؟", "ok": true, "why": "cheaper = أرخص. سؤال مهذب عند ارتفاع السعر." },
+        { "en": "Yes, I am.", "ar": "نعم، أنا كذلك.", "ok": false, "why": "السؤال Do you like it? يُجاب عنه بـ Yes, I do أو No, I don't." },
+        { "en": "I am fine, thank you.", "ar": "أنا بخير، شكرًا.", "ok": false, "why": "لا علاقة له بالسؤال." }
+      ],
+      "hint": "السؤال بـ Do you…؟ فالجواب Yes, I do. ولو السعر عالٍ: cheaper = أرخص.",
+      "type": ["Do you have a cheaper one?", "Yes, I do. But do you have a cheaper one?"] },
+    { "en": "Yes, we have this one for ten pounds.", "ar": "نعم، عندنا هذا بعشرة جنيهات.",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "I will take it.", "ar": "سآخذه.", "ok": true, "why": "I will take it تعني «سأشتريه» وهي الجملة المعتادة عند الشراء." },
+        { "en": "I am sorry.", "ar": "أنا آسفة.", "ok": false, "why": "لا داعي للاعتذار هنا." },
+        { "en": "How are you?", "ar": "كيف حالك؟", "ok": false, "why": "سؤال لا علاقة له بالشراء." }
+      ],
+      "hint": "عند قرار الشراء: I will take it.",
+      "type": ["I will take it.", "I'll take it."] },
+    { "en": "Thank you. Have a nice day!", "ar": "شكرًا لك. يومًا سعيدًا!",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Thank you. You too.", "ar": "شكرًا لك. وأنت أيضًا.", "ok": true, "why": "You too = وأنت أيضًا، وهي الرد المعتاد على Have a nice day." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "لا معنى لها في هذا الموضع." },
+        { "en": "I am ten years old.", "ar": "عمري عشر سنوات.", "ok": false, "why": "لا علاقة لها بالوداع." }
+      ],
+      "hint": "Have a nice day! يُرد عليها بـ You too.",
+      "type": ["Thank you. You too.", "You too."] }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "عند الطبيب",
+   "titleEn": "At the doctor",
+   "intro": "وصف الألم وفهم تعليمات الدواء. جمل قصيرة ومهمة.",
+   "weak": { "label": "الصحة والجسم", "href": "#/test/topic-health" },
+   "steps": [
+    { "en": "Good morning. What is the problem?", "ar": "صباح الخير. ما المشكلة؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "I have a headache.", "ar": "عندي صداع.", "ok": true, "why": "I have a… تصف الألم: I have a headache / a pain in my back." },
+        { "en": "I am ten years old.", "ar": "عمري عشر سنوات.", "ok": false, "why": "لم يُسأل عن عمرك." },
+        { "en": "Nice to meet you.", "ar": "سعيدة بلقائك.", "ok": false, "why": "الموقف ليس تعارفًا." }
+      ],
+      "hint": "لوصف الألم: I have a headache (صداع) / I have a pain in my…",
+      "type": ["I have a headache.", "I have a pain in my back.", "I have a stomach ache."] },
+    { "en": "Do you have a temperature?", "ar": "هل عندك حرارة؟",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Yes, I feel very hot.", "ar": "نعم، أشعر بحرارة شديدة.", "ok": true, "why": "السؤال بـ Do you…؟ والجواب Yes, I do أو شرح الحال." },
+        { "en": "My name is Lina.", "ar": "اسمي لينا.", "ok": false, "why": "لا علاقة له بالسؤال." },
+        { "en": "I am from Egypt.", "ar": "أنا من مصر.", "ok": false, "why": "الطبيب يسأل عن صحتك لا عن بلدك." }
+      ],
+      "hint": "temperature = حرارة. الجواب: Yes, I do أو No, I don't.",
+      "type": ["Yes, I do.", "No, I don't.", "Yes, I feel very hot."] },
+    { "en": "Take this medicine twice a day.", "ar": "خُذي هذا الدواء مرتين في اليوم.",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "Thank you, doctor.", "ar": "شكرًا يا دكتور.", "ok": true, "why": "بعد التعليمات نشكر الطبيب." },
+        { "en": "I am fine, thank you.", "ar": "أنا بخير، شكرًا.", "ok": false, "why": "أنتِ هنا لأنك لست بخير." },
+        { "en": "A table for one, please.", "ar": "طاولة لشخص واحد، من فضلك.", "ok": false, "why": "هذه جملة مطعم، لا علاقة لها بالطبيب." }
+      ],
+      "hint": "medicine = دواء، twice a day = مرتين يوميًا.",
+      "type": ["Thank you, doctor.", "Thank you."] },
+    { "en": "Come back next week if you are not better.", "ar": "ارجعي الأسبوع القادم إن لم تتحسّني.",
+      "ask": "اختاري ردك:",
+      "opts": [
+        { "en": "OK. Thank you very much.", "ar": "حسنًا. شكرًا جزيلًا.", "ok": true, "why": "رد مناسب: موافقة وشكر." },
+        { "en": "How old are you?", "ar": "كم عمرك؟", "ok": false, "why": "سؤال غير مناسب للطبيب." },
+        { "en": "I am hungry.", "ar": "أنا جائعة.", "ok": false, "why": "لا علاقة له بالتعليمات." }
+      ],
+      "hint": "OK = حسنًا، thank you = شكرًا.",
+      "type": ["OK. Thank you very much.", "OK, thank you.", "Thank you."] }
+   ]
+  }
+ ]
+}

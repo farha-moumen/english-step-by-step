@@ -14,7 +14,7 @@ function hash(text) {
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'audio/manifest.json'), 'utf8'));
 const data = {};
-for (const f of ['levels', 'alphabet', 'phonics', 'vocab', 'reading', 'dialogues', 'exams']) {
+for (const f of ['levels', 'alphabet', 'phonics', 'vocab', 'reading', 'dialogues', 'exams', 'talk']) {
   data[f] = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data', f + '.json'), 'utf8'));
 }
 
@@ -25,6 +25,7 @@ data.vocab.words.forEach((w) => { texts.add(w.en); texts.add(w.ex); });
 data.reading.steps.forEach((s) => { (s.items || []).forEach((i) => texts.add(i.en)); if (s.story) s.story.lines.forEach((l) => texts.add(l.en)); });
 data.dialogues.items.forEach((d) => d.lines.forEach((l) => texts.add(l.en)));
 data.exams.exams.forEach((e) => e.questions.forEach((q) => { if (q.audio) texts.add(q.audio); }));
+data.talk.scenarios.forEach((sc) => sc.steps.forEach((st) => { texts.add(st.en); st.opts.forEach((o) => { if (o.ok) texts.add(o.en); }); }));
 
 let missing = [], badfile = [], mismatch = [];
 for (const t of texts) {

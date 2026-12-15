@@ -3,7 +3,7 @@
    - ess-shell-vX: the app itself (HTML, CSS, JS, content data). Versioned, replaced on update.
    - ess-media-v1: every audio clip. NEVER deleted, so a content update cannot throw the
      user back to needing the network for clips they already downloaded. */
-const VERSION = 'ess-shell-v1.2.0';
+const VERSION = 'ess-shell-v1.3.0';
 const MEDIA = 'ess-media-v1';
 const SHELL = [
   './',
@@ -18,6 +18,7 @@ const SHELL = [
   './assets/views3.js',
   './assets/questions.js',
   './assets/views4.js',
+  './assets/views5.js',
   './assets/profile.js',
   './assets/app.js',
   './assets/data/levels.json',
@@ -27,6 +28,7 @@ const SHELL = [
   './assets/data/reading.json',
   './assets/data/dialogues.json',
   './assets/data/exams.json',
+  './assets/data/talk.json',
   './audio/manifest.json',
   './audio/sizes.json',
   './docs/audio-meta.json',

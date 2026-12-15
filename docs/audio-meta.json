@@ -62,6 +62,15 @@
   "dur": 0.43,
   "text": "C"
  },
+ "3661654a": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.18,
+  "text": "Can I pay by card?"
+ },
  "a11e56c2": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -70,6 +79,15 @@
   "file": "en_US-lessac-medium",
   "dur": 1.14,
   "text": "Close your eyes."
+ },
+ "89914eaa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.23,
+  "text": "Come back next week if you are not better."
  },
  "e1d42a33": {
   "source": "piper",
@@ -106,6 +124,24 @@
   "file": "en_US-lessac-medium",
   "dur": 1.68,
   "text": "December is the last month."
+ },
+ "47529c41": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.25,
+  "text": "Do you have a cheaper one?"
+ },
+ "4412b407": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "Do you have a temperature?"
  },
  "c00bf080": {
   "source": "piper",
@@ -197,6 +233,24 @@
   "dur": 0.46,
   "text": "G"
  },
+ "f83d6f6b": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.8,
+  "text": "Good evening. A table for one?"
+ },
+ "8f369de1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.8,
+  "text": "Good morning. What is the problem?"
+ },
  "ef910703": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -205,6 +259,15 @@
   "file": "en_US-lessac-medium",
   "dur": 0.84,
   "text": "Goodbye!"
+ },
+ "33602c48": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.74,
+  "text": "Goodbye! See you tomorrow."
  },
  "8739cba7": {
   "source": "piper",
@@ -296,6 +359,15 @@
   "dur": 1.32,
   "text": "He works eight hours."
  },
+ "f2f7a2d6": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.63,
+  "text": "Hello! Can I help you?"
+ },
  "283d9960": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -304,6 +376,15 @@
   "file": "en_US-lessac-medium",
   "dur": 1.66,
   "text": "Hello! I am Sara."
+ },
+ "0548a05d": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.43,
+  "text": "Hello! I am Sara. What is your name?"
  },
  "30f6b98f": {
   "source": "piper",
@@ -350,6 +431,24 @@
   "dur": 1.51,
   "text": "Her teacher is very kind."
  },
+ "ed8424d9": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.13,
+  "text": "Here is your bill."
+ },
+ "5007ae0e": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.09,
+  "text": "Here is your food. Enjoy your meal!"
+ },
  "ff74e87e": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -367,6 +466,15 @@
   "file": "en_US-lessac-medium",
   "dur": 2.66,
   "text": "Hi, Sara! I am Omar. How are you?"
+ },
+ "4d62bdfa": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.91,
+  "text": "How old are you?"
  },
  "cc0c0364": {
   "source": "piper",
@@ -394,6 +502,15 @@
   "file": "en_US-lessac-medium",
   "dur": 2.18,
   "text": "I am fine, thank you. And you?"
+ },
+ "957693ed": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.02,
+  "text": "I am from Egypt."
  },
  "c2227bbc": {
   "source": "piper",
@@ -529,6 +646,15 @@
   "file": "en_US-lessac-medium",
   "dur": 1.06,
   "text": "I have a black cat."
+ },
+ "d0d1a6f0": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.95,
+  "text": "I have a headache."
  },
  "acbd8b57": {
   "source": "piper",
@@ -728,6 +854,15 @@
   "dur": 1.23,
   "text": "I will pay by card."
  },
+ "37a7cf06": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 0.85,
+  "text": "I will take it."
+ },
  "fae02009": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -917,6 +1052,15 @@
   "dur": 1.32,
   "text": "May is a beautiful month."
  },
+ "0d595c86": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.18,
+  "text": "Medium, please."
+ },
  "2cedb29f": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -1088,6 +1232,15 @@
   "dur": 2.07,
   "text": "My name is Adam. Where are you from?"
  },
+ "d7bc6dd2": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.1,
+  "text": "My name is Lina."
+ },
  "d7134433": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -1169,6 +1322,15 @@
   "dur": 2.14,
   "text": "Nice to meet you too. Goodbye!"
  },
+ "c9ec665f": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.24,
+  "text": "Nice to meet you, Lina. How are you?"
+ },
  "1d21c060": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -1204,6 +1366,15 @@
   "file": "en_US-lessac-medium",
   "dur": 0.42,
   "text": "O"
+ },
+ "ad45d5f1": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.03,
+  "text": "OK. Thank you very much."
  },
  "ecf21807": {
   "source": "wikimedia",
@@ -1312,6 +1483,15 @@
   "file": "en_US-lessac-medium",
   "dur": 0.42,
   "text": "R"
+ },
+ "98495564": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.38,
+  "text": "Rice, please."
  },
  "d60c1322": {
   "source": "piper",
@@ -1520,6 +1700,15 @@
   "dur": 0.36,
   "text": "T"
  },
+ "3a6124b7": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.81,
+  "text": "Take this medicine twice a day."
+ },
  "34ca87e0": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -1546,6 +1735,42 @@
   "file": "en_US-lessac-medium",
   "dur": 1.16,
   "text": "Thank you for the water."
+ },
+ "b882bf75": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.09,
+  "text": "Thank you very much."
+ },
+ "c14f9eeb": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.02,
+  "text": "Thank you, doctor."
+ },
+ "962d3731": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.67,
+  "text": "Thank you. Have a nice day!"
+ },
+ "22672eff": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.22,
+  "text": "Thank you. You too."
  },
  "adb2b0d7": {
   "source": "piper",
@@ -2042,6 +2267,15 @@
   "dur": 1.28,
   "text": "This month is cold."
  },
+ "73cad450": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.39,
+  "text": "This one is twenty pounds. Do you like it?"
+ },
  "b6a50992": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -2149,6 +2383,15 @@
   "file": "en_US-lessac-medium",
   "dur": 1.17,
   "text": "Wash your hands."
+ },
+ "335b9244": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.01,
+  "text": "Water, please."
  },
  "eb1bdc97": {
   "source": "piper",
@@ -2258,6 +2501,15 @@
   "dur": 0.92,
   "text": "What is your name?"
  },
+ "0217df97": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.21,
+  "text": "What size do you need?"
+ },
  "1f73ce42": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -2267,6 +2519,24 @@
   "dur": 0.93,
   "text": "What time is it?"
  },
+ "c0dc7d58": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.3,
+  "text": "What would you like to drink?"
+ },
+ "280c6c10": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.18,
+  "text": "Where are you from?"
+ },
  "e3cbda20": {
   "source": "piper",
   "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
@@ -2275,6 +2545,15 @@
   "file": "en_US-lessac-medium",
   "dur": 1.31,
   "text": "Where is your passport?"
+ },
+ "b4730b61": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.56,
+  "text": "Would you like rice or bread?"
  },
  "308048d6": {
   "source": "piper",
@@ -2320,6 +2599,42 @@
   "file": "en_US-lessac-medium",
   "dur": 1.44,
   "text": "Yes, I am a student."
+ },
+ "c1dd7e50": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.86,
+  "text": "Yes, I am looking for a shirt."
+ },
+ "a56bc1ba": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 1.59,
+  "text": "Yes, I feel very hot."
+ },
+ "8b047046": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.55,
+  "text": "Yes, please. A table for one."
+ },
+ "e3eebbcd": {
+  "source": "piper",
+  "licence": "CC BY 4.0 (Piper voice en_US-lessac-medium)",
+  "author": "Piper TTS, rhasspy/piper-voices",
+  "page": "https://github.com/rhasspy/piper",
+  "file": "en_US-lessac-medium",
+  "dur": 2.17,
+  "text": "Yes, we have this one for ten pounds."
  },
  "0db6c75d": {
   "source": "piper",
