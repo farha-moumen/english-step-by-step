@@ -56,6 +56,9 @@
     if (!state.activity.some((a) => a.d === t)) state.activity.push({ d: t, xp: 0, lessons: 0 });
     state.activity = state.activity.slice(-90);
     save();
+    if (state.streak.count > 1) {
+      try { if (window.ESS.onMilestone) window.ESS.onMilestone('streak', null); } catch (e) {} /* cheer-streak */
+    }
   }
 
   function addXP(n) {
@@ -81,6 +84,9 @@
     const a = state.activity.find((x) => x.d === dayKey());
     if (a) a.lessons = Object.values(state.lessons).filter((l) => l.at && dayKey(l.at) === a.d).length;
     save();
+    const kind = String(id).indexOf('exam-') === 0 ? 'exam' : String(id).indexOf('unit') !== -1 ? 'unit'
+      : String(id).indexOf('letter-') === 0 ? 'letter' : 'lesson';
+    try { if (window.ESS.onMilestone) window.ESS.onMilestone(kind, id); } catch (e) {}
   }
 
   function setScore(id, score) {
@@ -111,6 +117,7 @@
 
   function setExam(id, res) {
     const prev = state.exams[id] || { best: 0 };
+    const passed = (res.pct || 0) >= 70;
     state.exams[id] = {
       best: Math.max(prev.best || 0, res.pct),
       last: res.pct,
@@ -120,6 +127,9 @@
     };
     touchDay();
     save();
+    if (passed && (!prev.best || res.pct > prev.best)) {
+      try { if (window.ESS.onMilestone) window.ESS.onMilestone(String(id).indexOf('unit-') === 0 ? 'unit' : 'exam', id); } catch (e) {}
+    }
   }
 
   function stats() {

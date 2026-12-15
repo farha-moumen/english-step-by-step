@@ -191,6 +191,7 @@
     A.preload();
     loadData().then(() => {
       render();
+      if (!window.ESS.profile.name()) setTimeout(() => window.ESS.profile.askName(), 600);
     }).catch(() => {
       view.innerHTML = '<div class="wrap"><h1>تعذر تحميل محتوى الموقع</h1><p class="muted">تأكد من الاتصال بالإنترنت في أول زيارة، ثم أعد تحميل الصفحة.</p></div>';
     });

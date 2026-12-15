@@ -136,7 +136,9 @@
 
   /* pick a variant for a point, avoiding the type that was just missed */
   function pickVariant(point, avoidType) {
-    let vs = point.variants;
+    /* a round always asks in English first; the Arabic wording is only used to re-ask a miss */
+    let vs = point.variants.filter((v) => v.lang === 'en');
+    if (!vs.length) vs = point.variants;
     if (avoidType) {
       const alt = vs.filter((v) => v.type !== avoidType);
       if (alt.length) vs = alt;

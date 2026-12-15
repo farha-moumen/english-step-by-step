@@ -146,6 +146,7 @@
     host.innerHTML =
       '<div class="crumb"><a href="#/">الرئيسية</a> ' + icon('chev') + ' إنجازاتي</div>' +
       '<h1>إنجازاتي</h1>' +
+      window.ESS.profile.settingsRow() +
       '<div class="grid g4 mb">' +
         '<div class="stat"><b>' + st.xp + '</b><span>نقطة</span></div>' +
         '<div class="stat"><b>' + st.streak + '</b><span>يوم متتابع</span></div>' +
@@ -171,6 +172,7 @@
          !S.isDone('reading') ? 'انتقل إلى القراءة الأولى.' : 'راجع كلماتك الضعيفة ثم جرّب الامتحان النهائي.') + '</p></div>' +
       '<div class="hr"></div>' +
       '<button class="btn btn-ghost btn-sm" id="resetBtn">تصفير التقدّم</button>';
+    window.ESS.profile.mountSettingsRow(host);
     host.querySelector('#resetBtn').addEventListener('click', () => {
       U.openSheet('<h3 style="margin-top:0">تصفير التقدّم</h3><p>سيُحذف كل تقدّمك المحفوظ على هذا الجهاز: الدروس، النتائج، المفضلة. لا يمكن الرجوع.</p>' +
         '<div class="btn-row"><button class="btn btn-primary" id="yes">نعم، صفّر</button><button class="btn btn-ghost" id="no">إلغاء</button></div>');
