@@ -90,6 +90,7 @@
   const ROUTES = [
     [/^\/?$/, 'home', 0],
     [/^\/start$/, 'start', 0],
+    [/^\/intro$/, 'intro', 0],
     [/^\/levels$/, 'levels', 0],
     [/^\/lessons$/, 'lessons', 0],
     [/^\/letters$/, 'letters', 0],
@@ -146,7 +147,7 @@
   }
 
   function titleFor(m) {
-    const map = { home: 'تعلّم الإنجليزية خطوة بخطوة', start: 'ابدأ من الصفر', levels: 'المستويات', lessons: 'الدروس',
+    const map = { home: 'تعلّم الإنجليزية خطوة بخطوة', start: 'ابدأ من الصفر', intro: 'كيف تدرس على الموقع', levels: 'المستويات', lessons: 'الدروس',
       letters: 'الحروف والأصوات', letter: 'حرف', phonics: 'دروس الأصوات', phonicsLesson: 'درس صوت',
       dictionary: 'القاموس', reading: 'القراءة', readingStep: 'قراءة', listening: 'الاستماع', writing: 'الكتابة',
       dialogues: 'المحادثات', dialogue: 'محادثة', tests: 'الاختبارات', test: 'اختبار', plan: 'خطتي',
