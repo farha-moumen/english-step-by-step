@@ -50,10 +50,10 @@
     return function restore(bringIntoView) {
       if (bringIntoView) {
         const q = host.querySelector('.q-wrap') || host;
-        /* wait one frame so the new question is laid out, then put it under the header */
+        /* wait one frame so the new question is laid out, then put its top just under the header */
         requestAnimationFrame(() => {
-          if (q.scrollIntoView) q.scrollIntoView({ block: 'start', behavior: 'auto' });
-          else window.scrollTo({ top: Math.max(0, top - 84), behavior: 'auto' });
+          const abs = q.getBoundingClientRect().top + (window.scrollY || 0);
+          window.scrollTo({ top: Math.max(0, abs - 84), behavior: 'auto' });
         });
       } else {
         window.scrollTo({ top: y, behavior: 'auto' });

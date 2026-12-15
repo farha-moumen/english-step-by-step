@@ -4,7 +4,7 @@
   const $ = U.$, $$ = U.$$, icon = U.icon, esc = U.esc;
   const view = $('#view');
 
-  const APP_VERSION = '1.4.2';
+  const APP_VERSION = '1.4.3';
 
   const DATA_FILES = {
     levels: './assets/data/levels.json',
