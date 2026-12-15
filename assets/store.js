@@ -11,6 +11,7 @@
     words: {},     // wordId -> { seen, right, wrong, box, due, last }
     favs: [],      // wordId
     exams: {},     // examId -> { best, last, at, correct, total }
+    points: {},    // pointId -> { right, wrong, box, lastType, last }
     daily: { date: null, xp: 0 },
     activity: []   // [{ d, xp, lessons }]
   });
@@ -28,6 +29,7 @@
         state.lessons = p.lessons || {};
         state.words = p.words || {};
         state.exams = p.exams || {};
+        state.points = p.points || {};
         state.favs = p.favs || [];
         state.activity = p.activity || [];
       }
@@ -134,6 +136,27 @@
              favs: state.favs.length, todayXP: state.daily.date === dayKey() ? state.daily.xp : 0 };
   }
 
+  function point(id, correct, type) {
+    if (!id) return;
+    const p = state.points[id] || { right: 0, wrong: 0, box: 0, lastType: null, last: null };
+    if (correct) { p.right++; p.box = Math.min(5, (p.box || 0) + 1); }
+    else { p.wrong++; p.box = 0; }
+    if (type) p.lastType = type;
+    p.last = Date.now();
+    state.points[id] = p;
+    save();
+  }
+
+  function pointStats(id) { return state.points[id] || null; }
+
+  function mastered(prefix) {
+    const out = {};
+    Object.entries(state.points).forEach(([k, v]) => {
+      if (!prefix || k.indexOf(prefix) === 0) out[k] = v;
+    });
+    return out;
+  }
+
   function setTheme(t) { state.theme = t; save(); }
 
   function reset() { state = blank(); save(); }
@@ -141,6 +164,6 @@
   window.ESS = window.ESS || {};
   window.ESS.store = {
     load, save, state: () => state, addXP, isDone, setDone, setScore, wordSeen,
-    isFav, toggleFav, setExam, stats, setTheme, reset, dayKey
+    isFav, toggleFav, setExam, stats, setTheme, reset, dayKey, point, pointStats, mastered
   };
 })();

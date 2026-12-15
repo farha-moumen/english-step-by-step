@@ -56,6 +56,7 @@
           card('#/lessons', 'book', 'الدروس', d.levels.units.length + ' وحدة في Pre-A1') +
           card('#/dictionary', 'cards', 'القاموس', d.vocab.words.length + ' كلمة مع النطق') +
           card('#/reading', 'head', 'القراءة والاستماع', '4 خطوات متدرجة') +
+          card('#/shadowing', 'mic', 'الترديد', 'اسمع، سجّل صوتك، قارن') +
           card('#/tests', 'medal', 'الاختبارات', 'اختبار لكل درس + امتحان نهائي') +
           card('#/progress', 'chart', 'إنجازاتي', st.exams['exam-pre-a1'] ? 'أفضل نتيجة ' + st.exams['exam-pre-a1'].best + '%' : 'ابدأ لتظهر نتيجتك') +
         '</div>' +

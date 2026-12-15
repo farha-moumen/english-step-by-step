@@ -130,6 +130,15 @@
       const after = $('.q-after', host);
       if (after) after.hidden = false;
       fillExplanation();
+      /* wrong answer: the same point comes back straight away, worded differently (Arabic) */
+      if (answers[idx] !== q.a && q.retry && !q._retried) {
+        q._retried = true;
+        const nxt = questions[idx + 1];
+        if (!(nxt && nxt.isRetry && nxt.point === q.point)) {
+          questions.splice(idx + 1, 0, Object.assign({}, q.retry, { _retried: true }));
+        }
+      }
+      if (options.onAnswer) options.onAnswer(q, answers[idx] === q.a);
     }
 
     function fillExplanation() {
