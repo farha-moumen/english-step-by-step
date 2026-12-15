@@ -140,7 +140,7 @@ a.card:hover{transform:translateY(-2px);border-color:var(--blue)}
 .stat span{font-size:.8rem;color:var(--ink-3)}
 
 /* quiz */
-.q-wrap{max-width:720px;margin:0 auto}
+.q-wrap{max-width:720px;margin:0 auto;scroll-margin-top:84px}
 .q-num{font-size:.85rem;color:var(--ink-3);font-weight:700;margin-bottom:6px}
 .q-text{font-size:1.15rem;font-weight:700;margin:0 0 16px}
 .q-audio{margin:0 0 14px}

@@ -49,8 +49,9 @@
     const top = host.getBoundingClientRect().top + y;
     return function restore(bringIntoView) {
       if (bringIntoView) {
-        const target = Math.max(0, top - 72); // 72px clears the sticky header
-        window.scrollTo({ top: target, behavior: 'auto' });
+        const q = host.querySelector('.q-wrap') || host;
+        if (q.scrollIntoView) q.scrollIntoView({ block: 'start', behavior: 'auto' });
+        else window.scrollTo({ top: Math.max(0, top - 84), behavior: 'auto' });
       } else {
         window.scrollTo({ top: y, behavior: 'auto' });
       }
