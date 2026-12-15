@@ -50,8 +50,11 @@
     return function restore(bringIntoView) {
       if (bringIntoView) {
         const q = host.querySelector('.q-wrap') || host;
-        if (q.scrollIntoView) q.scrollIntoView({ block: 'start', behavior: 'auto' });
-        else window.scrollTo({ top: Math.max(0, top - 84), behavior: 'auto' });
+        /* wait one frame so the new question is laid out, then put it under the header */
+        requestAnimationFrame(() => {
+          if (q.scrollIntoView) q.scrollIntoView({ block: 'start', behavior: 'auto' });
+          else window.scrollTo({ top: Math.max(0, top - 84), behavior: 'auto' });
+        });
       } else {
         window.scrollTo({ top: y, behavior: 'auto' });
       }
