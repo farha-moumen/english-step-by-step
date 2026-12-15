@@ -60,6 +60,8 @@
           card('#/progress', 'chart', 'إنجازاتي', st.exams['exam-pre-a1'] ? 'أفضل نتيجة ' + st.exams['exam-pre-a1'].best + '%' : 'ابدأ لتظهر نتيجتك') +
         '</div>' +
       '</div>' +
+    window.ESS.offline.mount(host);
+      '<div class="section">' + window.ESS.offline.ui() + '</div>' +
       '<div class="section">' +
         '<div class="note">المستوى الحالي: <b>Pre-A1</b> — مفتوح بالكامل. المستويات A1 حتى C1 ستُضاف بعد اعتماد هذا المستوى، ولن تجد في الموقع صفحة بلا محتوى.</div>' +
       '</div>';

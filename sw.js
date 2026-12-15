@@ -1,13 +1,17 @@
 /* ENGLISH STEP BY STEP — service worker
-   Shell + content data are precached so the app opens offline.
-   Audio clips are cached the first time they are played (one file per word). */
-const VERSION = 'ess-v1.0.0';
+   Two caches:
+   - ess-shell-vX: the app itself (HTML, CSS, JS, content data). Versioned, replaced on update.
+   - ess-media-v1: every audio clip. NEVER deleted, so a content update cannot throw the
+     user back to needing the network for clips they already downloaded. */
+const VERSION = 'ess-shell-v1.0.1';
+const MEDIA = 'ess-media-v1';
 const SHELL = [
   './',
   './index.html',
   './assets/styles.css',
   './assets/store.js',
   './assets/audio.js',
+  './assets/offline.js',
   './assets/core.js',
   './assets/views.js',
   './assets/views2.js',
@@ -21,6 +25,7 @@ const SHELL = [
   './assets/data/dialogues.json',
   './assets/data/exams.json',
   './audio/manifest.json',
+  './audio/sizes.json',
   './docs/audio-meta.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -33,7 +38,11 @@ self.addEventListener('install', (e) => {
 });
 
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(
+    caches.keys().then((keys) => Promise.all(
+      keys.filter((k) => k !== VERSION && k !== MEDIA).map((k) => caches.delete(k))
+    )).then(() => self.clients.claim())
+  );
 });
 
 self.addEventListener('fetch', (e) => {
@@ -42,24 +51,24 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // audio clips: cache first, then network, then keep it
-  if (url.pathname.indexOf('/audio/') !== -1 && !url.pathname.endsWith('manifest.json')) {
+  // audio clips: cache first (any cache), then network, then keep the clip in the media cache
+  if (url.pathname.indexOf('/audio/') !== -1 && !url.pathname.endsWith('manifest.json') && !url.pathname.endsWith('sizes.json')) {
     e.respondWith(
-      caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+      caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req).then((res) => {
         const copy = res.clone();
-        caches.open(VERSION).then((c) => c.put(req, copy));
+        caches.open(MEDIA).then((c) => c.put(req, copy)).catch(() => {});
         return res;
       }).catch(() => new Response('', { status: 504 })))
     );
     return;
   }
 
-  // everything else: network first, fall back to cache (so updates land)
+  // app shell and data: network first (so updates land), fall back to the cache offline
   e.respondWith(
     fetch(req).then((res) => {
       const copy = res.clone();
       caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
       return res;
-    }).catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))
+    }).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('./index.html')))
   );
 });
