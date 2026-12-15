@@ -43,7 +43,11 @@
         { type: 'listen-name', lang: 'en', q: 'Listen, then choose the letter you hear.', audio: L.say,
           opts: o3.opts, a: o3.a, why: 'You heard the letter ' + L.up + ' — its name is ' + L.nameAr + ' ' + L.ipa + '.' },
         { type: 'sound', lang: 'en', q: 'Which letter does this word start with?', audio: w2.en,
-          opts: o4.opts, a: o4.a, why: w2.en + ' starts with ' + L.up + '.' }
+          opts: o4.opts, a: o4.a, why: w2.en + ' starts with ' + L.up + '.' },
+        { type: 'listen-name-ar', lang: 'ar', q: 'استمع ثم اختر الحرف الذي سمعته.', audio: L.say,
+          opts: o3.opts, a: o3.a, why: 'الحرف المسموع هو ' + L.up + ' واسمه ' + L.nameAr + '.' },
+        { type: 'sound-ar', lang: 'ar', q: 'استمع: بأي حرف تبدأ هذه الكلمة؟', audio: w2.en,
+          opts: o4.opts, a: o4.a, why: w2.en + ' تبدأ بالحرف ' + L.up + '.' }
       ]
     };
   }
@@ -65,7 +69,9 @@
       { type: 'en2ar-ar', lang: 'ar', q: 'ما معنى «' + w.en + '»؟', opts: a1, a: a1.indexOf(w.ar),
         why: w.en + ' = ' + w.ar + '.' },
       { type: 'ar2en-ar', lang: 'ar', q: 'كيف نقول «' + w.ar + '» بالإنجليزية؟', opts: a2, a: a2.indexOf(w.en),
-        why: '«' + w.ar + '» = ' + w.en + '.' }
+        why: '«' + w.ar + '» = ' + w.en + '.' },
+      { type: 'listen-ar', lang: 'ar', q: 'استمع واختر الكلمة التي سمعتها.', audio: w.en, opts: a3, a: a3.indexOf(w.en),
+        why: 'الكلمة المسموعة ' + w.en + ' — ' + w.ar + '.' }
     ];
     // example with a gap, when the word really appears in its own example
     try {
@@ -75,6 +81,8 @@
         const g = shuffle(uniq([w.en].concat(otherEn)));
         variants.push({ type: 'gap', lang: 'en', q: 'Complete: ' + gap, opts: g, a: g.indexOf(w.en),
           why: 'The missing word is ' + w.en + ' — ' + w.ar + '.' });
+        variants.push({ type: 'gap-ar', lang: 'ar', q: 'أكمل الفراغ: ' + gap, opts: g, a: g.indexOf(w.en),
+          why: 'الكلمة الناقصة ' + w.en + ' — ' + w.ar + '.' });
       }
     } catch (e) {}
     return { id: 'word-' + w.id, kind: 'vocab', variants: variants };
