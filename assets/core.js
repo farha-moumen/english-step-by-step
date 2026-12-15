@@ -116,7 +116,7 @@
         const d = parseInt(b.getAttribute('data-nav'), 10);
         if (d > 0 && idx === questions.length - 1) return finish();
         idx = Math.max(0, Math.min(questions.length - 1, idx + d));
-        render(true);
+        render(false);
       }));
       restore(bringIntoView);
     }
@@ -177,8 +177,8 @@
         '<button class="btn btn-primary" type="button" data-retry>أعد المحاولة</button>' +
         (options.backHref ? '<a class="btn btn-ghost" href="' + options.backHref + '">رجوع</a>' : '') +
         '</div></div>';
-      $('[data-retry]', host).addEventListener('click', () => { idx = 0; answers.length = 0; render(true); });
-      restore(true);
+      $('[data-retry]', host).addEventListener('click', () => { idx = 0; answers.length = 0; render(false); });
+      restore(false);
       if (options.onFinish) options.onFinish(correct, total, p);
     }
 
